@@ -25,6 +25,24 @@ INPUTS = [COMP / "validation_scores.csv", PRE / "validation_features.csv",
 SVM = "one_class_svm"
 
 
+def plot_process_distributions(frame, groups, path):
+    """Save process densities by review group; missing process columns raise KeyError."""
+    fig, axes = plt.subplots(len(PROCESS), figsize=(8, 2.3*len(PROCESS)), constrained_layout=True)
+    try:
+        for ax, col in zip(axes, PROCESS):
+            bins = np.histogram_bin_edges(frame[col], bins=30)
+            for group in ("reference", "candidate"):
+                values = frame.loc[groups == group, col]
+                if not values.empty:
+                    ax.hist(values, bins=bins, density=True, histtype="step", label=group)
+            ax.set_xlabel(col)
+            ax.set_ylabel("Density")
+            ax.legend()
+        fig.savefig(path)
+    finally:
+        plt.close(fig)
+
+
 def run(output=ROOT / "anomaly_analysis"):
     """Write a new validation review directory. Raise ValueError on inconsistent inputs."""
     output = Path(output).resolve()
@@ -78,20 +96,16 @@ def run(output=ROOT / "anomaly_analysis"):
             lines.append(f"- {model} 후보 {flags[model].sum()}건, SVM과 공통 {(flags[model] & mask).sum()}건, 단독 {(flags[model] & flags.sum(axis=1).eq(1)).sum()}건")
         lines += ["", "변수 분포는 후보 집단의 연관성을 보여준다. 고장 원인이나 개별 변수 기여도는 확정할 수 없다. 고장 라벨은 선정 후 비교에만 사용했다."]
         (stage / "report.md").write_text("\n".join(lines)+"\n", encoding="utf-8")
-        for name, columns in [("scores", list(SCORE_COLUMNS.values())), ("process", PROCESS)]:
-            fig, axes = plt.subplots(len(columns), figsize=(8, 2.3*len(columns)), constrained_layout=True)
-            for ax, col in zip(axes, columns):
-                bins = np.histogram_bin_edges(frame[col], bins=30)
-                if name == "scores":
-                    ax.hist(frame[col], bins=bins)
-                    ax.axvline(frame[col].quantile(THRESHOLD_QUANTILE), color="red", label="95th percentile")
-                else:
-                    for group in ("reference", "candidate"):
-                        ax.hist(frame.loc[groups == group,col], bins=bins, density=True, histtype="step", label=group)
-                ax.set_xlabel(col)
-                ax.legend()
-            fig.savefig(stage / f"{name}.png")
-            plt.close(fig)
+        columns = list(SCORE_COLUMNS.values())
+        fig, axes = plt.subplots(len(columns), figsize=(8, 2.3*len(columns)), constrained_layout=True)
+        for ax, col in zip(axes, columns):
+            ax.hist(frame[col], bins=30)
+            ax.axvline(frame[col].quantile(THRESHOLD_QUANTILE), color="red", label="95th percentile")
+            ax.set_xlabel(col)
+            ax.legend()
+        fig.savefig(stage / "scores.png")
+        plt.close(fig)
+        plot_process_distributions(frame, groups, stage / "process.png")
         summary = dict(rows=len(frame), input_sha256=hashes, quantile=THRESHOLD_QUANTILE,
                        rule="score >= linear quantile", thresholds=thresholds, counts=flags.sum().to_dict())
         (stage / "summary.json").write_text(json.dumps(summary, indent=2))

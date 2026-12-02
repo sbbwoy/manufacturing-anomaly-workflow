@@ -1,0 +1,9 @@
+{
+  "model": "one_class_svm",
+  "model_path": "../artifacts/unsupervised_comparison/one_class_svm.joblib",
+  "model_sha256": "75bcbff6fbbc175ed5d1b1c80852b4c922d51db745b76b68dd57937b444540ff",
+  "preprocessor_path": "../artifacts/preprocessing/preprocessor.joblib",
+  "preprocessor_sha256": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+  "threshold_source": "../artifacts/anomaly_analysis/summary.json",
+  "validation_quantile": 0.95
+}
