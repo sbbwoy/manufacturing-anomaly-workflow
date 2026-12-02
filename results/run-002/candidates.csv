@@ -1,0 +1,3 @@
+UID,Product ID,source_row,csv_row,anomaly_score,is_candidate,Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min]
+10004,L10004,3,5,25.48161189649223,True,L,309,320,2500,60,250
+10005,M10005,4,6,25.26173638355984,True,M,308,319,1200,75,240

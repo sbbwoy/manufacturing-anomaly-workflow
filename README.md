@@ -24,6 +24,8 @@ python run_workflow.py --input examples/incoming.csv --output results/run-001
 
 ## Development Log
 
+- [2026-12-02 통합 이상탐지 워크플로우 MVP 개발 보고서](docs/build-log/2026-12-02-workflow-mvp-development-report.md)
+
 - [2026-12-02 이상 후보 분석 개발 보고서](docs/build-log/2026-12-02-development-report.md)
 
 - [2026-11-16 제조 공정 이상탐지 워크플로우 개발 리포트](docs/build-log/2026-11-16-development-report.md)
