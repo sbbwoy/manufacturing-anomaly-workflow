@@ -4,7 +4,7 @@ An automated workflow for detecting anomalies and analyzing manufacturing proces
 ## 신규 공정 CSV 추론
 
 ```sh
-python run_workflow.py --input incoming.csv --output results/run-001
+python run_workflow.py --input examples/incoming.csv --output results/run-001
 ```
 
 한 줄에 관측 한 건인 UTF-8 CSV를 사용한다. 필수 열은 양의 정수형 고유 `UID`, 문자열 `Product ID`, `Type`(L/M/H), 유한한 수치형 `Air temperature [K]`, `Process temperature [K]`, `Rotational speed [rpm]`, `Torque [Nm]`, `Tool wear [min]`이다. 라벨·고장 플래그는 선택 사항이며 추론 특징에서 제외한다. 선택 열 `source_row`는 0부터 시작하는 원본 위치, `csv_row`는 헤더를 포함한 줄 번호다. 둘 다 생략하면 입력 순서로 부여한다.
