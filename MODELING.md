@@ -89,3 +89,9 @@ One-Class SVM을 이번 네 비지도 모델 중 후속 검토 후보로 선정�
   선택 결과 및 Test 미접근 기록이 있다.
 - 합성 테스트는 fit 호출에 라벨이 전달되지 않는 점, Validation 라벨을 읽는 시점, LOF novelty 점수 방향,
   네 점수 정의, 재현성, 입력 검증 및 Test 파일 미접근을 검사한다.
+
+## Validation 이상 후보 분석
+
+비교 실행의 입력 해시로 Validation 특징·추적 파일의 행 순서를 확인하고 UID, Product ID, 원본 행 위치를 점수 파일과 대조한다. 학습 때 저장한 StandardScaler를 역변환해 원래 단위의 공정값을 복원한다. 전체 원본 CSV와 Test 파일은 열지 않는다.
+
+각 모델의 Validation 점수에서 선형 보간 95분위수를 구하고 동점을 포함한다. 저장된 임계값 및 후보 수와 대조한다. One-Class SVM 후보는 점수 내림차순, 동점은 UID 오름차순이다. 변수 비교의 기준 집단은 해당 모델의 기준 미만 관측이다. 점수 척도는 모델마다 다르다. UID별 모델 선택 여부와 후보 집단의 통계는 각각 model_candidates.csv와 variable_statistics.csv에서 확인할 수 있다.

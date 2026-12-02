@@ -1,0 +1,25 @@
+{
+  "rows": 2000,
+  "input_sha256": {
+    "validation_scores.csv": "c1c44c1221673631de9399d892c1cf86a8b7a681259e40c49408f3ff7055daa5",
+    "validation_features.csv": "1001d97ca740fff720f20b99270250e735337886f107fee605ddf4c6002adccd",
+    "validation_tracking.csv": "82f3107240f6598184314267f2b55119b2c3ef294e61f78726ef65445ac1bbe0",
+    "preprocessor.joblib": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+    "summary.json": "cb110dcc7f730a566eada359f420490de09b9fea3849955482ac1f70770181bd",
+    "metrics.csv": "e7bb8a5ebb7b3fa4e03bd12eddb0b49fd4e0d4c78071a79690c8ce5eb6d41efd"
+  },
+  "quantile": 0.95,
+  "rule": "score >= linear quantile",
+  "thresholds": {
+    "isolation_forest": 0.07157438510753457,
+    "lof": 1.1997733682835368,
+    "one_class_svm": 0.052620755474891916,
+    "pca": 0.12246190342469748
+  },
+  "counts": {
+    "isolation_forest": 100,
+    "lof": 100,
+    "one_class_svm": 100,
+    "pca": 100
+  }
+}
