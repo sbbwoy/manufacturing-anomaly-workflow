@@ -1,0 +1,6 @@
+UID,Product ID,Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min]
+10001,L10001,L,299,310,1500,40,100
+10002,M10002,M,300,311,1450,42,120
+10003,H10003,H,301,312,1550,38,80
+10004,L10004,L,309,320,2500,60,250
+10005,M10005,M,308,319,1200,75,240

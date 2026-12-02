@@ -1,6 +1,10 @@
 # AI4I 모델링: 기준 모델과 이상 점수
 
-## 실행
+## 현재 MVP의 추론 기준
+
+신규 공정 CSV는 `run_workflow.py`로 처리한다. 설정에서 지정한 기존 전처리기와 One-Class SVM을 로드해 transform과 -decision_function만 호출한다. Validation 95분위수(약 0.05262076) 이상을 검토 후보로 표시한다. 신규 배치의 후보 비율은 0%부터 100%까지 달라질 수 있다. 아래 Logistic Regression 기록은 과거 지도학습 평가에 해당한다.
+
+## 기존 실험 실행
 
 `python train_models.py --input artifacts/preprocessing --output artifacts/modeling`
 
@@ -47,7 +51,11 @@
 
 ## 비지도 모델 비교
 
-### 실행과 비교 조건
+### 현재 MVP의 추론 기준
+
+신규 공정 CSV는 `run_workflow.py`로 처리한다. 설정에서 지정한 기존 전처리기와 One-Class SVM을 로드해 transform과 -decision_function만 호출한다. Validation 95분위수(약 0.05262076) 이상을 검토 후보로 표시한다. 신규 배치의 후보 비율은 0%부터 100%까지 달라질 수 있다. 아래 Logistic Regression 기록은 과거 지도학습 평가에 해당한다.
+
+## 기존 실험 실행과 비교 조건
 
 `compare_unsupervised.py`는 기존 `artifacts/preprocessing`의 11개 특징을 사용한다. Train 특징만 모델별
 `fit`에 전달하며 Train 라벨은 파싱하지 않는다. 네 모델의 Validation 점수 산출을 마친 뒤에만 Validation
