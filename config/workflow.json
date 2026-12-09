@@ -5,5 +5,6 @@
   "preprocessor_path": "../artifacts/preprocessing/preprocessor.joblib",
   "preprocessor_sha256": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
   "threshold_source": "../artifacts/anomaly_analysis/summary.json",
+  "threshold_source_sha256": "a169f2c8e380b7e7fbe8bb5e9f72e49b98440dd2939d6d62c030c0d2ef63145d",
   "validation_quantile": 0.95
 }
