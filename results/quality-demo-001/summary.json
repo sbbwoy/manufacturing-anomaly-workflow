@@ -1,0 +1,78 @@
+{
+  "model": "one_class_svm",
+  "threshold": 0.052620755474891916,
+  "settings": {
+    "model": "one_class_svm",
+    "model_path": "../artifacts/unsupervised_comparison/one_class_svm.joblib",
+    "model_sha256": "75bcbff6fbbc175ed5d1b1c80852b4c922d51db745b76b68dd57937b444540ff",
+    "preprocessor_path": "../artifacts/preprocessing/preprocessor.joblib",
+    "preprocessor_sha256": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+    "threshold_source": "../artifacts/anomaly_analysis/summary.json",
+    "threshold_source_sha256": "a169f2c8e380b7e7fbe8bb5e9f72e49b98440dd2939d6d62c030c0d2ef63145d",
+    "validation_quantile": 0.95
+  },
+  "sha256": {
+    "threshold_source": "a169f2c8e380b7e7fbe8bb5e9f72e49b98440dd2939d6d62c030c0d2ef63145d",
+    "model": "75bcbff6fbbc175ed5d1b1c80852b4c922d51db745b76b68dd57937b444540ff",
+    "preprocessor": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+    "input": "f0894c7658a8a2766ab2f6a6896ead08ede217beefed740fdc64d87e202d7951",
+    "config": "bde742b61c32f5165581e47bfea745c2d17139a39fc3e336644c1253ccdf43f3"
+  },
+  "input_quality": {
+    "missing_rate": {
+      "definition": "Empty, whitespace-only or CSV NA cells / cells in present, unique required columns",
+      "numerator": 0,
+      "denominator": 40,
+      "value": 0.0,
+      "status": "evaluated"
+    },
+    "out_of_range_rate": {
+      "definition": "Finite numeric cells outside a configured range / finite numeric cells with a configured range",
+      "numerator": null,
+      "denominator": 0,
+      "value": null,
+      "status": "not_evaluated",
+      "reason": "No QA ranges configured"
+    },
+    "missing_columns": [],
+    "duplicate_columns": [],
+    "rows": 5,
+    "missing_cells_by_column": {
+      "UID": 0,
+      "Product ID": 0,
+      "Type": 0,
+      "Air temperature [K]": 0,
+      "Process temperature [K]": 0,
+      "Rotational speed [rpm]": 0,
+      "Torque [Nm]": 0,
+      "Tool wear [min]": 0
+    }
+  },
+  "integrity": {
+    "threshold_source": {
+      "status": "verified",
+      "expected": "a169f2c8e380b7e7fbe8bb5e9f72e49b98440dd2939d6d62c030c0d2ef63145d",
+      "actual": "a169f2c8e380b7e7fbe8bb5e9f72e49b98440dd2939d6d62c030c0d2ef63145d"
+    },
+    "model": {
+      "status": "verified",
+      "expected": "75bcbff6fbbc175ed5d1b1c80852b4c922d51db745b76b68dd57937b444540ff",
+      "actual": "75bcbff6fbbc175ed5d1b1c80852b4c922d51db745b76b68dd57937b444540ff"
+    },
+    "preprocessor": {
+      "status": "verified",
+      "expected": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+      "actual": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0"
+    }
+  },
+  "rows": 5,
+  "candidates": 2,
+  "candidate_fraction": 0.4,
+  "candidate_rate": {
+    "definition": "Observations scoring at or above the frozen threshold / scored observations",
+    "numerator": 2,
+    "denominator": 5,
+    "value": 0.4
+  },
+  "elapsed_seconds": 1.1342215999611653
+}
