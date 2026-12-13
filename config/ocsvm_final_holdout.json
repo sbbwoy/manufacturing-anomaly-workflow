@@ -1,0 +1,19 @@
+{
+  "model": "one_class_svm",
+  "model_path": "../artifacts/unsupervised_comparison/one_class_svm.joblib",
+  "model_sha256": "75bcbff6fbbc175ed5d1b1c80852b4c922d51db745b76b68dd57937b444540ff",
+  "preprocessor_path": "../artifacts/preprocessing/preprocessor.joblib",
+  "preprocessor_sha256": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+  "threshold_source": "../artifacts/anomaly_analysis/summary.json",
+  "threshold_source_sha256": "a169f2c8e380b7e7fbe8bb5e9f72e49b98440dd2939d6d62c030c0d2ef63145d",
+  "validation_quantile": 0.95,
+  "threshold": 0.052620755474891916,
+  "expected_rows": 2000,
+  "validation_scores_sha256": "c1c44c1221673631de9399d892c1cf86a8b7a681259e40c49408f3ff7055daa5",
+  "preprocessing_summary_sha256": "58d49cca2cc005ad6ee6517bd6fcb0226cbb7e26b0853eef070a1173a7d24c3c",
+  "test_input_sha256": {
+    "split_manifest.csv": "69770dd4b4f08a964d077e25cda89965b2bcb04bc99a5fa15e16168d77d1e017",
+    "test_features.csv": "1d821762e74782d9f00fa1736a755239a95a10c6399e82b69230190c84198f8e",
+    "test_tracking.csv": "4c29a7408fa15e41ad702e926b914c045642eeb9bca867ede231ed0d6e8ae1ec"
+  }
+}

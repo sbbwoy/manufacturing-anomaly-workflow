@@ -103,3 +103,23 @@ One-Class SVM을 이번 네 비지도 모델 중 후속 검토 후보로 선정�
 비교 실행의 입력 해시로 Validation 특징·추적 파일의 행 순서를 확인하고 UID, Product ID, 원본 행 위치를 점수 파일과 대조한다. 학습 때 저장한 StandardScaler를 역변환해 원래 단위의 공정값을 복원한다. 전체 원본 CSV와 Test 파일은 열지 않는다.
 
 각 모델의 Validation 점수에서 선형 보간 95분위수를 구하고 동점을 포함한다. 저장된 임계값 및 후보 수와 대조한다. One-Class SVM 후보는 점수 내림차순, 동점은 UID 오름차순이다. 변수 비교의 기준 집단은 해당 모델의 기준 미만 관측이다. 점수 척도는 모델마다 다르다. UID별 모델 선택 여부와 후보 집단의 통계는 각각 model_candidates.csv와 variable_statistics.csv에서 확인할 수 있다.
+
+## One-Class SVM 최종 Test 평가
+
+저장된 전처리기로 만든 Test 특징에 고정된 One-Class SVM의 `-decision_function`을 1회 적용했다. Validation과 Test에 같은 임계값 `0.052620755474891916`을 사용했다. 실행 기록은 저장소에서 중복 실행을 차단한다. [고정 설정](config/ocsvm_final_holdout.json) · [실행 기록](artifacts/ocsvm_final_holdout_execution.json)
+
+| 지표 | Validation | Test |
+|---|---:|---:|
+| AP | 0.277678 | 0.206055 |
+| ROC-AUC | 0.852203 | 0.823689 |
+| Precision | 0.240000 | 0.187500 |
+| Recall | 0.352941 | 0.308824 |
+| F1 | 0.285714 | 0.233333 |
+| F2 | 0.322581 | 0.273438 |
+| FPR | 3.93% | 4.71% |
+| 후보 비율 | 5.00% | 5.60% |
+| TN / FP / FN / TP | 1856 / 76 / 44 / 24 | 1841 / 91 / 47 / 21 |
+
+두 분할 모두 2,000건 중 Machine failure 양성은 68건이었다. Test에서 라벨 음성 후보는 15건 늘고 양성 후보는 3건 줄어 정밀도와 재현율이 낮아졌다. AP와 ROC-AUC도 하락했다. [평가 보고서와 UID 분석](artifacts/ocsvm_final_holdout/report.md)
+
+AI4I Test는 과거 전체 데이터 EDA와 Logistic Regression 평가에 사용됐다. Machine failure는 이상탐지의 대리 라벨이며 전체 공정 이상을 포괄하지 않는다. 현장·설비·시간 간 일반화는 미검증이며 이 결과를 근거로 모델 또는 임계값을 조정하지 않았다.

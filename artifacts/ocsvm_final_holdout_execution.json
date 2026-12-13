@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "model": "one_class_svm",
+  "threshold": 0.052620755474891916,
+  "config_sha256": "7f47a54022f769e8c3af28e683c6a61e795e927d115e22c10be96e7fd87c56b5",
+  "claimed_at_utc": "2026-12-09T07:18:54.955355+00:00",
+  "decision_function_calls": 1,
+  "completed_at_utc": "2026-12-09T07:18:55.785304+00:00",
+  "output": "artifacts/ocsvm_final_holdout"
+}
