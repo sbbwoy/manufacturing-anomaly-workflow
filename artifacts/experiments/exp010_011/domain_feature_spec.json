@@ -1,0 +1,78 @@
+{
+  "domains": {
+    "D1": {
+      "features": [
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Temperature difference [K]",
+        "Rotational speed [rpm]"
+      ],
+      "hypothesis": "Thermal management and rotational speed"
+    },
+    "D2": {
+      "features": [
+        "Mechanical power [W]"
+      ],
+      "hypothesis": "Mechanical power"
+    },
+    "D3": {
+      "features": [
+        "Tool wear [min]"
+      ],
+      "hypothesis": "Tool wear"
+    },
+    "D4": {
+      "features": [
+        "Torque [Nm]",
+        "Torque x tool wear [Nm min]"
+      ],
+      "hypothesis": "Torque and torque-wear load"
+    },
+    "D5": {
+      "features": [
+        "Rotational speed [rpm]",
+        "Torque [Nm]"
+      ],
+      "hypothesis": "Speed-torque relationship"
+    }
+  },
+  "direct_overlap_counts": {
+    "Air temperature [K]": 1,
+    "Process temperature [K]": 1,
+    "Temperature difference [K]": 1,
+    "Rotational speed [rpm]": 2,
+    "Mechanical power [W]": 1,
+    "Tool wear [min]": 1,
+    "Torque [Nm]": 2,
+    "Torque x tool wear [Nm min]": 1
+  },
+  "derived_dependence": "Temperature difference is linear in both temperatures; power uses speed and torque; torque-wear uses both load and wear.",
+  "weighting": "Fixed G1-G4 use per-domain OCSVM. G2 averages domain scores equally; repeated features can receive indirect extra influence. G4 assigns half to full A5 and half to domain mean.",
+  "methods": {
+    "robust_z": "Maximum absolute coordinate deviation divided by 1.4826 x training MAD; zero MAD uses population SD, then exact matches to a constant score 0 and differences score 1.",
+    "empirical_tail": "Maximum -log upper-tail count of absolute deviations from each training median, plus-one corrected including ties.",
+    "ocsvm": "RBF, nu=0.03, gamma=0.01, training StandardScaler.",
+    "isolation_forest": "200 trees, seed 42, training StandardScaler, negative decision function.",
+    "mahalanobis": "Training StandardScaler, training SVD rank cutoff 1e-10 times largest singular value, robust MCD support 0.75 in retained space, seed 42, squared distance. No usable rank, < max(10, 2*rank+1) rows, or unstable MCD uses sum of squared robust coordinate scores."
+  },
+  "integrations": {
+    "G0": "raw A5 OCSVM",
+    "G1": "max domain ECDF",
+    "G2": "mean domain ECDF",
+    "G3": "mean top two domain ECDF scores",
+    "G4": "0.5 full A5 ECDF + 0.5 mean domain ECDF"
+  },
+  "training_columns": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Temperature difference [K]",
+    "Mechanical power [W]",
+    "Torque x tool wear [Nm min]"
+  ],
+  "label_policy": "No label, failure mode, Type, identifier or row index enters any estimator. Existing outer fold membership is reused. Inner KFold is shuffled without labels; inner failure proxy metrics govern selection.",
+  "calibration": "Higher is more anomalous. Each outer ECDF uses three pooled inner OOF partitions. Inner calibration uses training-only cross-fits between the other two partitions. Midrank ECDF is fixed before held scores. G0 remains raw.",
+  "candidate_policy": "Descending score, ascending UID; candidate count is ceil(budget times held rows)."
+}
