@@ -1,0 +1,219 @@
+{
+  "settings": {
+    "fold_manifest": "artifacts/experiments/exp001_002/fold_manifest.csv",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "folds_per_seed": 5,
+    "model": {
+      "kernel": "rbf",
+      "nu": 0.05,
+      "gamma": "scale"
+    },
+    "candidate_fraction": 0.05,
+    "candidate_order": "score descending, UID ascending",
+    "correlation": "Pearson on transformed model features in the fit partition",
+    "baseline_tolerance": 1e-10,
+    "number_of_fits": 165,
+    "oof_rows": 264000
+  },
+  "variants": {
+    "A0": {
+      "description": "\uc804\uccb4 \ud2b9\uc9d5",
+      "omitted_numeric": [],
+      "include_type_one_hot": true,
+      "scaler": "StandardScaler",
+      "scale_by_type": false
+    },
+    "A1": {
+      "description": "\uc628\ub3c4\ucc28 \uc81c\uc678",
+      "omitted_numeric": [
+        "Temperature difference [K]"
+      ],
+      "include_type_one_hot": true,
+      "scaler": "StandardScaler",
+      "scale_by_type": false
+    },
+    "A2": {
+      "description": "\uae30\uacc4\uc801 \ub3d9\ub825 \uc81c\uc678",
+      "omitted_numeric": [
+        "Mechanical power [W]"
+      ],
+      "include_type_one_hot": true,
+      "scaler": "StandardScaler",
+      "scale_by_type": false
+    },
+    "A3": {
+      "description": "\ud1a0\ud06c\u00d7\uacf5\uad6c \ub9c8\ubaa8\uc2dc\uac04 \uc81c\uc678",
+      "omitted_numeric": [
+        "Torque x tool wear [Nm min]"
+      ],
+      "include_type_one_hot": true,
+      "scaler": "StandardScaler",
+      "scale_by_type": false
+    },
+    "A4": {
+      "description": "\ud30c\uc0dd\ubcc0\uc218 3\uac1c \uc81c\uc678",
+      "omitted_numeric": [
+        "Temperature difference [K]",
+        "Mechanical power [W]",
+        "Torque x tool wear [Nm min]"
+      ],
+      "include_type_one_hot": true,
+      "scaler": "StandardScaler",
+      "scale_by_type": false
+    },
+    "A5": {
+      "description": "Type \uc6d0\ud56b \uc81c\uc678",
+      "omitted_numeric": [],
+      "include_type_one_hot": false,
+      "scaler": "StandardScaler",
+      "scale_by_type": false
+    },
+    "B0": {
+      "description": "StandardScaler",
+      "omitted_numeric": [],
+      "include_type_one_hot": true,
+      "scaler": "StandardScaler",
+      "scale_by_type": false
+    },
+    "B1": {
+      "description": "RobustScaler",
+      "omitted_numeric": [],
+      "include_type_one_hot": true,
+      "scaler": "RobustScaler",
+      "scale_by_type": false
+    },
+    "B2": {
+      "description": "MinMaxScaler",
+      "omitted_numeric": [],
+      "include_type_one_hot": true,
+      "scaler": "MinMaxScaler",
+      "scale_by_type": false
+    },
+    "B3": {
+      "description": "Type\ubcc4 StandardScaler",
+      "omitted_numeric": [],
+      "include_type_one_hot": true,
+      "scaler": "StandardScaler",
+      "scale_by_type": true
+    },
+    "B4": {
+      "description": "Type\ubcc4 RobustScaler",
+      "omitted_numeric": [],
+      "include_type_one_hot": true,
+      "scaler": "RobustScaler",
+      "scale_by_type": true
+    }
+  },
+  "input_and_reference_sha256": {
+    "artifacts/preprocessing/train_features.csv": "9247148209d8c86303b440acbb5ce9778f44540960c705df16750248c4cd0f07",
+    "artifacts/preprocessing/train_tracking.csv": "b827eaefa2162dc5e5400563f625750bbf94d99d24e09a83282c6bab3bc101b3",
+    "artifacts/preprocessing/validation_features.csv": "1001d97ca740fff720f20b99270250e735337886f107fee605ddf4c6002adccd",
+    "artifacts/preprocessing/validation_tracking.csv": "82f3107240f6598184314267f2b55119b2c3ef294e61f78726ef65445ac1bbe0",
+    "artifacts/preprocessing/preprocessor.joblib": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+    "artifacts/unsupervised_comparison/summary.json": "cb110dcc7f730a566eada359f420490de09b9fea3849955482ac1f70770181bd",
+    "artifacts/unsupervised_comparison/validation_scores.csv": "c1c44c1221673631de9399d892c1cf86a8b7a681259e40c49408f3ff7055daa5",
+    "artifacts/experiments/exp001_002/fold_manifest.csv": "348a331804cd4884161597d97b79baa5e479ec7e8e31974c5b40d7159911ea95",
+    "artifacts/experiments/exp001_002/fold_metrics.csv": "54b3eb447e188503c06dd55ded843630fd13e333de1ded0e29e3ff6efaa1e2a2",
+    "artifacts/experiments/exp001_002/oof_scores.csv": "6fe7ff167f7ec8becef706a0c2b04319cab7b5da56431dbc34f60b6d7944d719",
+    "artifacts/experiments/exp001_002/aggregate_metrics.csv": "53baed6bd8104d15d1eb79bd0f69d83477e82a56d0b3d2cca3b6b2b774d37d9f",
+    "artifacts/experiments/exp001_002/type_metrics.csv": "00d05e1bdb1f99871bb56ef9b899819112df617c16e77360b18f04a7a572a5a9",
+    "artifacts/experiments/exp001_002/label_sensitivity.csv": "ef0105b029d412458eeec2fb74e2f221241256d668c442dc6e12153ea90a27c4",
+    "artifacts/experiments/exp001_002/error_analysis.csv": "8a29f1fa1f522ecefdae8a23775f7e1c57d38f8e7ab0339a789cbfe61c6d9511",
+    "artifacts/experiments/exp001_002/summary.json": "d187bde535aaf470cde39d16cc57e5fcff70f48d4a5b79e50db3b062cec762c6",
+    "artifacts/experiments/exp001_002/report.md": "a61706dd5861bf3901fa88238109a4f9daf38f81571f3290445986f614d40cce"
+  },
+  "baseline_max_abs_oof_score_difference": {
+    "A0": 0.0,
+    "B0": 0.0
+  },
+  "baseline_reference_metrics": {
+    "ap": 0.338183,
+    "precision_at_k": 0.271667,
+    "recall_at_k": 0.401167
+  },
+  "adoption_screen": {
+    "A1": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    },
+    "A2": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    },
+    "A3": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    },
+    "A4": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    },
+    "A5": {
+      "meets_mean_criteria": true,
+      "seeds_meeting_criteria": [
+        42,
+        43,
+        44
+      ]
+    },
+    "B1": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    },
+    "B2": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    },
+    "B3": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    },
+    "B4": {
+      "meets_mean_criteria": false,
+      "seeds_meeting_criteria": []
+    }
+  },
+  "operational_decision": "retain_existing_configuration",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "failures": [],
+  "unverified": [
+    "independent field generalization",
+    "physical causes",
+    "isolating the effect of feature/scaling changes from effective gamma"
+  ],
+  "integrity": {
+    "inputs_and_reference_unchanged": true,
+    "protected_open_attempts": 0,
+    "allowed_artifact_reads": [
+      "artifacts/experiments/exp001_002/aggregate_metrics.csv",
+      "artifacts/experiments/exp001_002/error_analysis.csv",
+      "artifacts/experiments/exp001_002/fold_manifest.csv",
+      "artifacts/experiments/exp001_002/fold_metrics.csv",
+      "artifacts/experiments/exp001_002/label_sensitivity.csv",
+      "artifacts/experiments/exp001_002/oof_scores.csv",
+      "artifacts/experiments/exp001_002/report.md",
+      "artifacts/experiments/exp001_002/summary.json",
+      "artifacts/experiments/exp001_002/type_metrics.csv",
+      "artifacts/preprocessing/preprocessor.joblib",
+      "artifacts/preprocessing/train_features.csv",
+      "artifacts/preprocessing/train_tracking.csv",
+      "artifacts/preprocessing/validation_features.csv",
+      "artifacts/preprocessing/validation_tracking.csv",
+      "artifacts/unsupervised_comparison/summary.json",
+      "artifacts/unsupervised_comparison/validation_scores.csv"
+    ]
+  }
+}
