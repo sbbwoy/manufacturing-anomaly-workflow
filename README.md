@@ -39,6 +39,23 @@ python run_workflow.py --input examples/incoming.csv --output results/week5-demo
 
 `python analyze_candidates.py`로 저장된 네 모델 점수와 Validation 추적정보를 분석한다. 기본 결과는 [분석 보고서](artifacts/anomaly_analysis/report.md), [후보 목록](artifacts/anomaly_analysis/candidates.csv), [변수 분포](artifacts/anomaly_analysis/process.png)에 있다. 기본 폴더가 이미 있으면 `python analyze_candidates.py --output artifacts/anomaly_analysis_repeat`처럼 새 경로를 지정한다.
 
+## 개발 실험 결과
+
+개발 실험은 AI4I의 Train·Validation에서 공정 이상 검토 후보를 비교한다. 고장 라벨은 사후 평가의 대리 지표로 사용한다. 아래 결과의 5% 후보 예산은 개발 비교 기준이며, 신규 공정 CSV 추론에는 저장된 전처리기·One-Class SVM·고정 Validation 임계값을 사용한다.
+
+| 실험 | 검토 내용 | 보고서 |
+| --- | --- | --- |
+| EXP-001–002 | 기준선 재현, 분할 누수 감사, 라벨·Type별 오류 진단 | [보고서](artifacts/experiments/exp001_002/report.md) |
+| EXP-003–004 | 특징 제거와 스케일링, Type 원핫 제외의 효과 | [보고서](artifacts/experiments/exp003_004/report.md) |
+| EXP-005–006 | OCSVM 중첩 튜닝, 비지도 모델 및 Autoencoder 비교 | [보고서](artifacts/experiments/exp005_006/report.md) |
+| EXP-007–008 | 후보 예산, 고정 임계값, 순위 앙상블과 재학습 안정성 | [보고서](artifacts/experiments/exp007_008/report.md) |
+| EXP-010–011 | 허용 라벨 진단과 공정 영역별 점수의 중첩 통합 | [보고서](artifacts/experiments/exp010_011/report.md) |
+| EXP-012 | ECDF 0점 집중 원인, 동일 모델 점수 보정, 영역별 OCSVM 튜닝 | [보고서](artifacts/experiments/exp012/report.md) |
+
+EXP-012는 같은 미학습 관측을 비교해 학습 크기에 따른 점수 척도 차이와 ECDF의 하단 압축을 확인했다. 외부 영역 점수의 평균 0점 비율은 기존 OOF ECDF에서 58.57%, 동일 모델의 미학습 보정 점수로 기준분포를 만들었을 때 0.06%였다.
+
+동일 5% 후보 예산에서 보정·튜닝 결합의 AP는 0.4970, Precision@K는 0.3692, Recall@K는 0.5451이었다. EXP-011 중첩 방식의 AP는 0.4608이었고, 재학습 후보 Jaccard는 0.9655에서 0.9362로 낮아졌다. 독립 현장 데이터 성능은 미검증이며 운영 모델과 경보 설정은 기존 구성을 유지한다. [비교 그래프](artifacts/experiments/exp012/calibration_comparison.png) · [실험 계획 및 검증 기록](PLANS.md)
+
 ## One-Class SVM 최종 Test 평가
 
 저장 모델과 고정 임계값으로 AI4I Test 2,000건을 한 번 평가했다. Test AP는 0.206055, ROC-AUC는 0.823689였으며 후보는 112건(5.60%)이었다. [Validation/Test 비교와 한계](artifacts/ocsvm_final_holdout/report.md) · [UID별 오탐·미탐](artifacts/ocsvm_final_holdout/test_errors.csv) · [PR 곡선](artifacts/ocsvm_final_holdout/pr_curve.png) · [혼동행렬](artifacts/ocsvm_final_holdout/confusion_matrix.png)
