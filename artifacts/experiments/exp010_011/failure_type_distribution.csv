@@ -1,0 +1,10 @@
+split,type,observations,machine_failure_proxy_positive,recorded_label_disagreement
+all,H,805,18,3
+all,L,4821,194,14
+all,M,2374,59,4
+train,H,601,13,3
+train,L,3636,149,9
+train,M,1763,41,3
+validation,H,204,5,0
+validation,L,1185,45,5
+validation,M,611,18,1
