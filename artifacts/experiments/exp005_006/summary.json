@@ -1,0 +1,138 @@
+{
+  "settings": {
+    "outer_seeds": [
+      42,
+      43,
+      44
+    ],
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "configurations": [
+      "A0",
+      "A5"
+    ],
+    "nu_grid": [
+      0.01,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "gamma_grid": [
+      "scale",
+      0.01,
+      0.05,
+      0.1,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "inner_selection": "AP within 0.001 of best; then highest mean F2, lowest AP SD, highest AP, grid order",
+    "inner_split_seed": "100 * outer seed + outer fold",
+    "candidate_fraction": 0.05,
+    "candidate_order": "ceil(0.05 * n), score descending, UID ascending",
+    "fixed_gamma_a0": 0.11224489795918376,
+    "fixed_gamma_a0_source": "EXP-003/004 A0 seed=42 fold=1",
+    "fixed_gamma_second": 0.125,
+    "fixed_nu": 0.05,
+    "autoencoder": {
+      "batch_size": 128,
+      "max_epochs": 100,
+      "patience": 10,
+      "learning_rate": 0.001,
+      "validation_fraction": 0.2,
+      "device": "cpu",
+      "init_seeds": [
+        42,
+        43,
+        44
+      ],
+      "architecture": "d-8-4-8-d, ReLU except linear output"
+    },
+    "stability_subsample_fraction": 0.9,
+    "jobs": 6
+  },
+  "baseline_max_abs_oof_score_difference": {
+    "A0": 0.0,
+    "A5": 0.0
+  },
+  "nested_total_fits": 2520,
+  "outer_evaluation_rows": 390,
+  "elapsed_seconds": 7991.555850200006,
+  "input_and_reference_sha256": {
+    "artifacts/preprocessing/train_features.csv": "9247148209d8c86303b440acbb5ce9778f44540960c705df16750248c4cd0f07",
+    "artifacts/preprocessing/train_tracking.csv": "b827eaefa2162dc5e5400563f625750bbf94d99d24e09a83282c6bab3bc101b3",
+    "artifacts/preprocessing/validation_features.csv": "1001d97ca740fff720f20b99270250e735337886f107fee605ddf4c6002adccd",
+    "artifacts/preprocessing/validation_tracking.csv": "82f3107240f6598184314267f2b55119b2c3ef294e61f78726ef65445ac1bbe0",
+    "artifacts/preprocessing/preprocessor.joblib": "658fd4fd7c32d0d6e64997734d3e9b7328f44602b331cbb68e2f92d6915984f0",
+    "artifacts/unsupervised_comparison/summary.json": "cb110dcc7f730a566eada359f420490de09b9fea3849955482ac1f70770181bd",
+    "artifacts/unsupervised_comparison/validation_scores.csv": "c1c44c1221673631de9399d892c1cf86a8b7a681259e40c49408f3ff7055daa5",
+    "artifacts/experiments/exp001_002/fold_manifest.csv": "348a331804cd4884161597d97b79baa5e479ec7e8e31974c5b40d7159911ea95",
+    "artifacts/experiments/exp001_002/fold_metrics.csv": "54b3eb447e188503c06dd55ded843630fd13e333de1ded0e29e3ff6efaa1e2a2",
+    "artifacts/experiments/exp001_002/oof_scores.csv": "6fe7ff167f7ec8becef706a0c2b04319cab7b5da56431dbc34f60b6d7944d719",
+    "artifacts/experiments/exp001_002/aggregate_metrics.csv": "53baed6bd8104d15d1eb79bd0f69d83477e82a56d0b3d2cca3b6b2b774d37d9f",
+    "artifacts/experiments/exp001_002/type_metrics.csv": "00d05e1bdb1f99871bb56ef9b899819112df617c16e77360b18f04a7a572a5a9",
+    "artifacts/experiments/exp001_002/label_sensitivity.csv": "ef0105b029d412458eeec2fb74e2f221241256d668c442dc6e12153ea90a27c4",
+    "artifacts/experiments/exp001_002/error_analysis.csv": "8a29f1fa1f522ecefdae8a23775f7e1c57d38f8e7ab0339a789cbfe61c6d9511",
+    "artifacts/experiments/exp001_002/summary.json": "d187bde535aaf470cde39d16cc57e5fcff70f48d4a5b79e50db3b062cec762c6",
+    "artifacts/experiments/exp001_002/report.md": "a61706dd5861bf3901fa88238109a4f9daf38f81571f3290445986f614d40cce",
+    "artifacts/experiments/exp003_004/fold_metrics.csv": "b71a39b81e8201273c2d79d92c7d2c6f47e1442ac06f6eb9876712e3dbbda1d6",
+    "artifacts/experiments/exp003_004/oof_scores.csv": "581430aabe565a1fc3d2fba3ee9f840ac8f54d49c9655a7686c69b96e16abb0d",
+    "artifacts/experiments/exp003_004/summary.json": "a07716280b56688129b3cdde9c956f7bbb3aab865d4229927b719049b5f19ac0",
+    "artifacts/experiments/exp003_004/aggregate_metrics.csv": "26694f0078ca50c8f80c6fdb8964a1c83d91d075bff4dfc1ac18856f943c4145",
+    "artifacts/experiments/exp003_004/paired_deltas.csv": "f0968d742952bb149471f0a5e524c5ecd0fc1d418a93c96a06759ce0ecf6bd86",
+    "artifacts/experiments/exp003_004/type_metrics.csv": "b43b34128aae643141d4e13efed7c3ca6e2611b2f20bdc09318134cb52f7b2ff",
+    "artifacts/experiments/exp003_004/feature_correlations.csv": "fa73b4c54b029c1096cd795393bc77e2967c2369ec16c4282b9758d077df162a",
+    "artifacts/experiments/exp003_004/comparison.png": "2b2786f0eb70e2098a14a92dfc0134808cdf8288a5aed1e0a74d43f0103d3df1",
+    "artifacts/experiments/exp003_004/report.md": "285b12a7bc4d9e31cb5bc598115627dd23fe0a60d05d7ba6cc6b6da29bbd54f1"
+  },
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "device": "cpu",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "failures": [],
+  "unverified": [
+    "independent field generalization",
+    "physical root causes",
+    "cross-platform reproducibility"
+  ],
+  "operational_decision": "retain_existing_configuration",
+  "integrity": {
+    "inputs_and_reference_unchanged": true,
+    "protected_open_attempts": 0,
+    "allowed_artifact_reads": [
+      "artifacts/experiments/exp001_002/aggregate_metrics.csv",
+      "artifacts/experiments/exp001_002/error_analysis.csv",
+      "artifacts/experiments/exp001_002/fold_manifest.csv",
+      "artifacts/experiments/exp001_002/fold_metrics.csv",
+      "artifacts/experiments/exp001_002/label_sensitivity.csv",
+      "artifacts/experiments/exp001_002/oof_scores.csv",
+      "artifacts/experiments/exp001_002/report.md",
+      "artifacts/experiments/exp001_002/summary.json",
+      "artifacts/experiments/exp001_002/type_metrics.csv",
+      "artifacts/experiments/exp003_004/aggregate_metrics.csv",
+      "artifacts/experiments/exp003_004/comparison.png",
+      "artifacts/experiments/exp003_004/feature_correlations.csv",
+      "artifacts/experiments/exp003_004/fold_metrics.csv",
+      "artifacts/experiments/exp003_004/oof_scores.csv",
+      "artifacts/experiments/exp003_004/paired_deltas.csv",
+      "artifacts/experiments/exp003_004/report.md",
+      "artifacts/experiments/exp003_004/summary.json",
+      "artifacts/experiments/exp003_004/type_metrics.csv",
+      "artifacts/preprocessing/preprocessor.joblib",
+      "artifacts/preprocessing/train_features.csv",
+      "artifacts/preprocessing/train_tracking.csv",
+      "artifacts/preprocessing/validation_features.csv",
+      "artifacts/preprocessing/validation_tracking.csv",
+      "artifacts/unsupervised_comparison/summary.json",
+      "artifacts/unsupervised_comparison/validation_scores.csv"
+    ]
+  }
+}
