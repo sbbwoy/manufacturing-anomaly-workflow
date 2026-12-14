@@ -60,7 +60,7 @@ EXP-012는 같은 미학습 관측을 비교해 학습 크기에 따른 점수 �
 
 [EXP-013](artifacts/experiments/exp013/report.md)과 [EXP-014](artifacts/experiments/exp014/report.md)를 거쳐 개발 자료 기반 최적화를 종료했다. [EXP-015](artifacts/experiments/exp015/report.md)에서 후보 6개를 동결했다. F03은 Q3, F06은 F04와 같은 M1 최대값을 사용한다. P1은 배치 상대 순위, P2는 미학습 보정 1,600행에서 정한 [고정 임계값](artifacts/experiments/exp015/threshold_policy.json)을 쓴다. 실험용 번들은 freeze_publication.load_verified()로 검증 후 로드한다.
 
-[EXP-016](artifacts/experiments/exp016/report.md)은 8개 시나리오와 5개 평가 seed로 55만 행을 생성했다. S06은 네 가지 주입률을 별도 배치로 구성한다. 평가 CSV는 로컬 protected_exp017/inputs 및 protected_exp017/truth에 따로 두며 Git에서 제외한다. 입력에는 UID가 연결 키로 포함되며 모델에는 공정 수치 8개만 전달한다. 합성 성능 평가는 [EXP-017 사전 등록 계획](artifacts/experiments/exp015/evaluation_protocol.md)에 따라 이후 수행한다.
+[EXP-016](artifacts/experiments/exp016/report.md)은 8개 시나리오와 5개 평가 seed로 55만 행을 생성했다. S06은 네 가지 주입률을 별도 배치로 구성한다. 평가 CSV는 로컬 protected_exp017/inputs 및 protected_exp017/truth에 따로 두며 Git에서 제외한다. 입력에는 UID가 연결 키로 포함되며 모델에는 공정 수치 8개만 전달한다. 합성 성능 평가는 [EXP-017 사전 등록 계획](artifacts/experiments/exp015/evaluation_protocol.md)에 따라 완료했다.
 
 재현하려면 기존 EXP-014까지의 허용 입력이 있고 EXP-015·016 출력이 없는 새 작업 트리에서 Python 3.14.7로 다음 명령을 실행한다. 기존 출력이 있으면 실행이 중단된다.
 
@@ -68,6 +68,12 @@ EXP-012는 같은 미학습 관측을 비교해 학습 크기에 따른 점수 �
 python experiment_freeze.py
 python experiment_synthetic.py
 ```
+
+## EXP-017 독립 합성 평가
+
+[평가 보고서](artifacts/experiments/exp017/report.md)에서 공정 이상 양성이 있는 45개 배치의 P1 5% 평균 AP는 F04가 0.2147로 가장 높았다. 전체 입력 Recall은 0.2936이었다. F04의 열관리 이상 Recall은 0.0398이었고 고정 임계값 경보율은 분포 이동에 민감했다. F04를 후속 통합 검토 후보로 제안한다. 현장 배포 판단과 선택 후 독립 성능 확인에는 새 데이터가 필요하다.
+
+동결된 입력·정답 폴더가 있는 환경에서 새 작업 트리의 python experiment_independent.py --vault PATH로 실행한다. PATH는 protected_exp017 디렉터리다. --phase infer로 예측만 봉인한 뒤 --phase evaluate로 해시를 재검증하고 정답을 연결할 수 있다. 대용량 예측은 Git에서 제외한 protected_exp017_predictions에 보관한다. 기존 결과 폴더는 덮어쓰지 않는다.
 
 ## One-Class SVM 최종 Test 평가
 
