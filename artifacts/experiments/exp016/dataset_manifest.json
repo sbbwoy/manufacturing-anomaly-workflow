@@ -1,0 +1,1271 @@
+{
+  "config_sha256": "9b5e88391f8470923478e4b01cf9ed4f454b51674e3a35fe563cb2856e647d22",
+  "rows": 550000,
+  "runs": [
+    {
+      "run_id": "S01-16101-3",
+      "seed": 16101,
+      "scenario": "S01",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "nominal",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0294,
+        "machine_failure": 0.0141,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S01-16101-3.csv",
+        "sha256": "65185cbee4f889750b9b2f4359f7f6b7b993b9ce87933908b4dac10e8cf29b2f"
+      },
+      "truth": {
+        "path": "truth/S01-16101-3.csv",
+        "sha256": "db7a19f4ae0b2d1d7a07a6c871f3d23ab1e60ba255619648a58600f19397a228"
+      }
+    },
+    {
+      "run_id": "S01-16102-3",
+      "seed": 16102,
+      "scenario": "S01",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "nominal",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0307,
+        "machine_failure": 0.0138,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S01-16102-3.csv",
+        "sha256": "127c5b580da66068bcf17494c949a00e1954c2a06e366629dd78662c879cc750"
+      },
+      "truth": {
+        "path": "truth/S01-16102-3.csv",
+        "sha256": "b54c51a06b38031b5675ed7f474e238c07529dab5732dd70c3e1094332407823"
+      }
+    },
+    {
+      "run_id": "S01-16103-3",
+      "seed": 16103,
+      "scenario": "S01",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "nominal",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0294,
+        "machine_failure": 0.0127,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S01-16103-3.csv",
+        "sha256": "04f5059210d859c7a3c53edf3b39a447ac032c682b359e6e8b59e84a6b6c4327"
+      },
+      "truth": {
+        "path": "truth/S01-16103-3.csv",
+        "sha256": "69944123cdf6766fb6430a46e0e74537a594fb87d4f44bab8aad0a32c424d0dc"
+      }
+    },
+    {
+      "run_id": "S01-16104-3",
+      "seed": 16104,
+      "scenario": "S01",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "nominal",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0284,
+        "machine_failure": 0.0115,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S01-16104-3.csv",
+        "sha256": "56eb7ee11f0340ffb0c21bf6b09ad9832145ed4e3dc7d68b7d91b5969394009d"
+      },
+      "truth": {
+        "path": "truth/S01-16104-3.csv",
+        "sha256": "5d2faa143710c4cf9b62fbd1e1b07ddc42ad6485cc4968f2a2410258b898db5f"
+      }
+    },
+    {
+      "run_id": "S01-16105-3",
+      "seed": 16105,
+      "scenario": "S01",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "nominal",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0295,
+        "machine_failure": 0.0122,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S01-16105-3.csv",
+        "sha256": "5ca73a1d68889441fb110da1de58765decd0e0785f43efd076b8f894ae0b1997"
+      },
+      "truth": {
+        "path": "truth/S01-16105-3.csv",
+        "sha256": "521293344f5e7b9574198a5e387f9f5441a8088bc242a2e83aab9df4ca468fc7"
+      }
+    },
+    {
+      "run_id": "S02-16101-3",
+      "seed": 16101,
+      "scenario": "S02",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.03,
+        "machine_failure": 0.0122,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S02-16101-3.csv",
+        "sha256": "fb38ad3b5788567346dcc04996bb935f2fddabc45b79d8a063f4d164066100e1"
+      },
+      "truth": {
+        "path": "truth/S02-16101-3.csv",
+        "sha256": "0af74eab07650944aebf084d7f7a937813b97b58939e70e496cd7f3f62676c0c"
+      }
+    },
+    {
+      "run_id": "S02-16102-3",
+      "seed": 16102,
+      "scenario": "S02",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0285,
+        "machine_failure": 0.0103,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S02-16102-3.csv",
+        "sha256": "b03ce622149080843d799351904f311e27146fa495b9f7d58bd6201b2b665431"
+      },
+      "truth": {
+        "path": "truth/S02-16102-3.csv",
+        "sha256": "ffc2f6f3e16e711c2375dd08a2e525738803a69276316669f39846770c815102"
+      }
+    },
+    {
+      "run_id": "S02-16103-3",
+      "seed": 16103,
+      "scenario": "S02",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0292,
+        "machine_failure": 0.0142,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S02-16103-3.csv",
+        "sha256": "eb06405716f778d349b511adfc8a0bb31a546517c0290fce759729220e2baf61"
+      },
+      "truth": {
+        "path": "truth/S02-16103-3.csv",
+        "sha256": "eb0216bea4b3da270ce040c0ce0df033f7742344ec24d56bdc3ee6bf84206d79"
+      }
+    },
+    {
+      "run_id": "S02-16104-3",
+      "seed": 16104,
+      "scenario": "S02",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.029,
+        "machine_failure": 0.0121,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S02-16104-3.csv",
+        "sha256": "52c3597034993778011d7d8eaba4172b8c0182372b097361c2e3bd9b1d595f01"
+      },
+      "truth": {
+        "path": "truth/S02-16104-3.csv",
+        "sha256": "7708a8bf86849c1581f64a66902d80feb7b35d4ae7f5e885c637069ee196c23f"
+      }
+    },
+    {
+      "run_id": "S02-16105-3",
+      "seed": 16105,
+      "scenario": "S02",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0286,
+        "machine_failure": 0.0134,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S02-16105-3.csv",
+        "sha256": "d0795c0aadf7e284cb5d0ab8e097c5455fcb5df16b5f0516f083ed6e996f7aab"
+      },
+      "truth": {
+        "path": "truth/S02-16105-3.csv",
+        "sha256": "9610397bab71352deaac8fdc09b48914008f3c9aee7708b820447c42e85758ac"
+      }
+    },
+    {
+      "run_id": "S03-16101-3",
+      "seed": 16101,
+      "scenario": "S03",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "dependency shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0284,
+        "machine_failure": 0.0123,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S03-16101-3.csv",
+        "sha256": "990df1799677f832dad277bb478a72a4fee3a28d79bee064d12ef64b13ec84f1"
+      },
+      "truth": {
+        "path": "truth/S03-16101-3.csv",
+        "sha256": "ebedaabbeef5b66a66ac086a6a63b1a4811b5a5f6440d9fa5f1b2e8642406625"
+      }
+    },
+    {
+      "run_id": "S03-16102-3",
+      "seed": 16102,
+      "scenario": "S03",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "dependency shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0311,
+        "machine_failure": 0.013,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S03-16102-3.csv",
+        "sha256": "dc0386d95aeec02e68d9f567bef23286674d8e0fe26b73ddcba75d84b3ae8b9a"
+      },
+      "truth": {
+        "path": "truth/S03-16102-3.csv",
+        "sha256": "ea6cf04e52aaa06e9da1509c5146ff57c11d633104d437b104c9e8708d968e0b"
+      }
+    },
+    {
+      "run_id": "S03-16103-3",
+      "seed": 16103,
+      "scenario": "S03",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "dependency shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0287,
+        "machine_failure": 0.0121,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S03-16103-3.csv",
+        "sha256": "c10ba18e6859a153903a3e4fed690fb78eacca43db05d0d8a70d85b2532a6a03"
+      },
+      "truth": {
+        "path": "truth/S03-16103-3.csv",
+        "sha256": "9b70acc5f83a888bdb371a662c26d1ef0a6f9815230bcbc67239334356575290"
+      }
+    },
+    {
+      "run_id": "S03-16104-3",
+      "seed": 16104,
+      "scenario": "S03",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "dependency shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0293,
+        "machine_failure": 0.0144,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S03-16104-3.csv",
+        "sha256": "326b65119a0b435da8742cfa6bbd35748f4cebd2e672e88040f3e8c9a03abac0"
+      },
+      "truth": {
+        "path": "truth/S03-16104-3.csv",
+        "sha256": "5a46d8a5a2414f320ea26d4d81db119afe9429481006495f3440a816117955b8"
+      }
+    },
+    {
+      "run_id": "S03-16105-3",
+      "seed": 16105,
+      "scenario": "S03",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "dependency shift",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0278,
+        "machine_failure": 0.0116,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S03-16105-3.csv",
+        "sha256": "5468edcb3d5408d1183d1f6fc799130f13930c31ef6ba8711ac6264d8ce89ea9"
+      },
+      "truth": {
+        "path": "truth/S03-16105-3.csv",
+        "sha256": "e83fd5fa90e773dd6c7ba01873627bdafc855c5400b36766db28ee003fde836c"
+      }
+    },
+    {
+      "run_id": "S04-16101-3",
+      "seed": 16101,
+      "scenario": "S04",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "alternative mechanisms",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0297,
+        "machine_failure": 0.0112,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S04-16101-3.csv",
+        "sha256": "09c6eb35cd58f10392c19a0f62acf53129d71606b22a5bd43aafd3033a566356"
+      },
+      "truth": {
+        "path": "truth/S04-16101-3.csv",
+        "sha256": "c2d1f1332053ac3f6cdb21ed8d24d6bcde68d83c219a1819b75e3de085b55b84"
+      }
+    },
+    {
+      "run_id": "S04-16102-3",
+      "seed": 16102,
+      "scenario": "S04",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "alternative mechanisms",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0308,
+        "machine_failure": 0.0125,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S04-16102-3.csv",
+        "sha256": "2c9a69c8dc6f8f2c6409943f2cbaf0dae32b014ae8cf21606776f866e159e00b"
+      },
+      "truth": {
+        "path": "truth/S04-16102-3.csv",
+        "sha256": "5bfee826d43bd0e3e80470aa81133272262e27a3b6769b6bfa8a7048c6f1eb64"
+      }
+    },
+    {
+      "run_id": "S04-16103-3",
+      "seed": 16103,
+      "scenario": "S04",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "alternative mechanisms",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0286,
+        "machine_failure": 0.0125,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S04-16103-3.csv",
+        "sha256": "18e79f44e792fbe6e470f64793ac7fcad6eb77237501b44acbde5b898273b525"
+      },
+      "truth": {
+        "path": "truth/S04-16103-3.csv",
+        "sha256": "f1b2d4b44f83585609647cc32657a042849f1c737f67f1df1bf399546197285b"
+      }
+    },
+    {
+      "run_id": "S04-16104-3",
+      "seed": 16104,
+      "scenario": "S04",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "alternative mechanisms",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.029,
+        "machine_failure": 0.0124,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S04-16104-3.csv",
+        "sha256": "977c59e6560b83afe057aefc5cfd4f3e8729d2a72a10a83ab13e63b94b9a3dc3"
+      },
+      "truth": {
+        "path": "truth/S04-16104-3.csv",
+        "sha256": "ff8c1fdacf3e1d709bfe73ec1fab9ad940560714b19485e9885465078b268b85"
+      }
+    },
+    {
+      "run_id": "S04-16105-3",
+      "seed": 16105,
+      "scenario": "S04",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "alternative mechanisms",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0272,
+        "machine_failure": 0.011,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S04-16105-3.csv",
+        "sha256": "868dbe3cc9e9051d9b8a1344381bcc26d22594f2ab5cc79221ac36d7468716ec"
+      },
+      "truth": {
+        "path": "truth/S04-16105-3.csv",
+        "sha256": "d35b6af382d830f1dbaf08b2e6082e21d85aa46a1d82f6c5426049d877a9c52d"
+      }
+    },
+    {
+      "run_id": "S05-16101-3",
+      "seed": 16101,
+      "scenario": "S05",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "sensor noise and missing",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0301,
+        "machine_failure": 0.014,
+        "sensor_anomaly": 0.0894,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S05-16101-3.csv",
+        "sha256": "964be97df442b0c4523df65ef89fefd1ac1a27ad3ed87676233fafdd0f56f466"
+      },
+      "truth": {
+        "path": "truth/S05-16101-3.csv",
+        "sha256": "087d79d5c48e166c5c1a43784e9dd08ecc8004cf26d328b73e0b35a36204491b"
+      }
+    },
+    {
+      "run_id": "S05-16102-3",
+      "seed": 16102,
+      "scenario": "S05",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "sensor noise and missing",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0304,
+        "machine_failure": 0.0146,
+        "sensor_anomaly": 0.0955,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S05-16102-3.csv",
+        "sha256": "b3845132fec403340ac0692c83fa0ffb165e038e3cd671b90894f62209363072"
+      },
+      "truth": {
+        "path": "truth/S05-16102-3.csv",
+        "sha256": "8b730f9702cde90a015846d68054908bba62515135d8aa6053847c879b913400"
+      }
+    },
+    {
+      "run_id": "S05-16103-3",
+      "seed": 16103,
+      "scenario": "S05",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "sensor noise and missing",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0316,
+        "machine_failure": 0.0133,
+        "sensor_anomaly": 0.0963,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S05-16103-3.csv",
+        "sha256": "b5a09172f3fcc9001fc32e78672fbc2b7f24e84dbdacae7256e98d670bcf3659"
+      },
+      "truth": {
+        "path": "truth/S05-16103-3.csv",
+        "sha256": "383ebfb7f0f82834a854398d95489c266569d75f6b9a6dd70721d4e2ac30609d"
+      }
+    },
+    {
+      "run_id": "S05-16104-3",
+      "seed": 16104,
+      "scenario": "S05",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "sensor noise and missing",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0314,
+        "machine_failure": 0.0139,
+        "sensor_anomaly": 0.0892,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S05-16104-3.csv",
+        "sha256": "6a3512b7193d250e1be703aaa54f40a7b5a510a91355fdfd262fda5b0dd1ed2c"
+      },
+      "truth": {
+        "path": "truth/S05-16104-3.csv",
+        "sha256": "dae9de8e204490c6f96d3fb2f7ccbcca9ccc793e4eafec707af896089885a4df"
+      }
+    },
+    {
+      "run_id": "S05-16105-3",
+      "seed": 16105,
+      "scenario": "S05",
+      "environment": "G2",
+      "requested": 0.03,
+      "description": "sensor noise and missing",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0309,
+        "machine_failure": 0.0138,
+        "sensor_anomaly": 0.0974,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S05-16105-3.csv",
+        "sha256": "30c211e251b7c590fa25383060314cabd1168258fec9546407fbb3b23581c6ea"
+      },
+      "truth": {
+        "path": "truth/S05-16105-3.csv",
+        "sha256": "500969de9d34c4cda3081245e615e27b9a29afb93bfe77a46d8ccd9f04cc0bbd"
+      }
+    },
+    {
+      "run_id": "S06-16101-1",
+      "seed": 16101,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.01,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0103,
+        "machine_failure": 0.0044,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16101-1.csv",
+        "sha256": "079691a6eecbe6769cae7910bd8e35dd03e71f0c3777995451685f7e12d08431"
+      },
+      "truth": {
+        "path": "truth/S06-16101-1.csv",
+        "sha256": "c20142f146d24273ad22aae013e32145d802d8b6af61f977d06b9c7ef2e1cc62"
+      }
+    },
+    {
+      "run_id": "S06-16102-1",
+      "seed": 16102,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.01,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0093,
+        "machine_failure": 0.0032,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16102-1.csv",
+        "sha256": "586c97174df7c26f1db85b723f418f807f1376c9fbcfaed6e0c246263022bb35"
+      },
+      "truth": {
+        "path": "truth/S06-16102-1.csv",
+        "sha256": "0feec0ae467ba391e7fdc6e550041dd26dd23f963998e5b9309ce30396420c12"
+      }
+    },
+    {
+      "run_id": "S06-16103-1",
+      "seed": 16103,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.01,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0132,
+        "machine_failure": 0.0067,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16103-1.csv",
+        "sha256": "f12bcac4460c91f6661145142b433855279c9371812ee051191d179b7b8f352c"
+      },
+      "truth": {
+        "path": "truth/S06-16103-1.csv",
+        "sha256": "382b48b81a49cfcba7c7e18e7e2b778f495393e65ebe3ffa6bf3b61f7e314306"
+      }
+    },
+    {
+      "run_id": "S06-16104-1",
+      "seed": 16104,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.01,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0111,
+        "machine_failure": 0.0053,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16104-1.csv",
+        "sha256": "f6d7a574c5646934d8da00b65a8f93169a1c948bf0aa104764ede2ca930197e6"
+      },
+      "truth": {
+        "path": "truth/S06-16104-1.csv",
+        "sha256": "e107cbdf540a91eb55cf9affe3ef3b7290a70236a8d1a17d516378f9acf379c7"
+      }
+    },
+    {
+      "run_id": "S06-16105-1",
+      "seed": 16105,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.01,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.009,
+        "machine_failure": 0.004,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16105-1.csv",
+        "sha256": "64ce502fa6b30ba016af8820a2b73afc085dc9ac5ea967a06e2b8eb7e814f8a2"
+      },
+      "truth": {
+        "path": "truth/S06-16105-1.csv",
+        "sha256": "4d264c7bbe70a4338adb18a64b733597f3e13fbabf4fb7cbb7ceafec748baa1d"
+      }
+    },
+    {
+      "run_id": "S06-16101-3",
+      "seed": 16101,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.03,
+        "machine_failure": 0.012,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16101-3.csv",
+        "sha256": "b5acd07c1a7a36a60ee01a316a3f844a157facfddbc04493d274e60e0d97d2ab"
+      },
+      "truth": {
+        "path": "truth/S06-16101-3.csv",
+        "sha256": "f6124f67a61fba03a21f55811fc78068d9610fde37710a91e05011760a55cb7d"
+      }
+    },
+    {
+      "run_id": "S06-16102-3",
+      "seed": 16102,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0285,
+        "machine_failure": 0.0131,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16102-3.csv",
+        "sha256": "ba87202396338ce4098d469191376842564943add4d3616331ac65b77197a394"
+      },
+      "truth": {
+        "path": "truth/S06-16102-3.csv",
+        "sha256": "df72f13be53123b5c17de1e28ab24d561e40e2484480f4b82c654d0ca6276198"
+      }
+    },
+    {
+      "run_id": "S06-16103-3",
+      "seed": 16103,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0324,
+        "machine_failure": 0.0147,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16103-3.csv",
+        "sha256": "dcb09830a04eef391f73fdc1c1077ce1abac62128090c13499b223c5df32128a"
+      },
+      "truth": {
+        "path": "truth/S06-16103-3.csv",
+        "sha256": "155303df4af956ee56a937f80b019150b3dbb013cbf38ade6a8acb94141ced46"
+      }
+    },
+    {
+      "run_id": "S06-16104-3",
+      "seed": 16104,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0309,
+        "machine_failure": 0.0131,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16104-3.csv",
+        "sha256": "3e9d2f69103e3788db22b14a4d78da6d71fc8bdf25902e7dd8684f6aa5bdd5fa"
+      },
+      "truth": {
+        "path": "truth/S06-16104-3.csv",
+        "sha256": "01fa3d3975c98719083c8efff1f69a7e406dabee3bc4e5f644fb1882901c55be"
+      }
+    },
+    {
+      "run_id": "S06-16105-3",
+      "seed": 16105,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.03,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0282,
+        "machine_failure": 0.0131,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16105-3.csv",
+        "sha256": "b6b6531bdcc365e33d1bb50ee8a1a027fd967b96c3ea676a9b301cbc4c735950"
+      },
+      "truth": {
+        "path": "truth/S06-16105-3.csv",
+        "sha256": "a6b903c7e26ad0236f80c3586d28b57bc726f5207f61e8ca1adfb77b057af435"
+      }
+    },
+    {
+      "run_id": "S06-16101-5",
+      "seed": 16101,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.05,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0503,
+        "machine_failure": 0.0221,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16101-5.csv",
+        "sha256": "23abea0c18edb506ea4a8f43c320cfedce2e1969c9e9d9640879ff7d553b4ac7"
+      },
+      "truth": {
+        "path": "truth/S06-16101-5.csv",
+        "sha256": "1cfe8bf633cd39b6c901b15a749af65f49d2bb9712ab8c42edad35114529aecd"
+      }
+    },
+    {
+      "run_id": "S06-16102-5",
+      "seed": 16102,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.05,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0497,
+        "machine_failure": 0.0213,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16102-5.csv",
+        "sha256": "b050f24571ad1a37aeae9961312ff8d0dacf190cc69b2b84c1d1f18d75360a39"
+      },
+      "truth": {
+        "path": "truth/S06-16102-5.csv",
+        "sha256": "2ec87d7697d5efae885e65565e7ed7434fa69920a55f5818edc7645a207be246"
+      }
+    },
+    {
+      "run_id": "S06-16103-5",
+      "seed": 16103,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.05,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0523,
+        "machine_failure": 0.0211,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16103-5.csv",
+        "sha256": "5abc2e43f2c2f13d82b2a26a9a7fd90cd9045d0baab75c1ecedb4acd2f633770"
+      },
+      "truth": {
+        "path": "truth/S06-16103-5.csv",
+        "sha256": "e1ca30ed8f3a6c7db2b9778042ea10698e7edb25d2c64fab5b3d689d61c0675e"
+      }
+    },
+    {
+      "run_id": "S06-16104-5",
+      "seed": 16104,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.05,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0512,
+        "machine_failure": 0.022,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16104-5.csv",
+        "sha256": "203098b9ad28e2024c2bca624073865cc05eedd2a1dd21a8dbf988426159f379"
+      },
+      "truth": {
+        "path": "truth/S06-16104-5.csv",
+        "sha256": "997c75cc897ccb003401fe6c5e8d01579dc0ef00ead0eda9f71baeb845c5b080"
+      }
+    },
+    {
+      "run_id": "S06-16105-5",
+      "seed": 16105,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.05,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0506,
+        "machine_failure": 0.0218,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16105-5.csv",
+        "sha256": "cf41a75c913907d9e08b9476a85b158610fd28e5656cbee3e39228a839adbe00"
+      },
+      "truth": {
+        "path": "truth/S06-16105-5.csv",
+        "sha256": "fbda40fe6c5c583608b3c63dc4f8acd033e580cd8d4e0fb7d712353eaf01c916"
+      }
+    },
+    {
+      "run_id": "S06-16101-10",
+      "seed": 16101,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.1,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.1012,
+        "machine_failure": 0.0459,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16101-10.csv",
+        "sha256": "a0a9f024663d6bd575e7f23d7881af5ae034677df2fa5ed48f28ce9fda322786"
+      },
+      "truth": {
+        "path": "truth/S06-16101-10.csv",
+        "sha256": "109df3123fcf766ec9bae361ce1a5349aeff4cd9f72cc31f33927552ac70b55f"
+      }
+    },
+    {
+      "run_id": "S06-16102-10",
+      "seed": 16102,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.1,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.1003,
+        "machine_failure": 0.0452,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16102-10.csv",
+        "sha256": "14d217f3b5fd61a1d0b356490d5e33cc710ea1ad6898e083da59e4323eed65a9"
+      },
+      "truth": {
+        "path": "truth/S06-16102-10.csv",
+        "sha256": "59fdd53cb71f8ce903c6e1081102b597c2d285d68506a8a9b193efaf52377818"
+      }
+    },
+    {
+      "run_id": "S06-16103-10",
+      "seed": 16103,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.1,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.1003,
+        "machine_failure": 0.0439,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16103-10.csv",
+        "sha256": "715e97cdb6cf650b51d9d64792a3e4297175d0a61720bce2a73209345a6740f4"
+      },
+      "truth": {
+        "path": "truth/S06-16103-10.csv",
+        "sha256": "594c4d77d2a8ceb15951525db870faf562c3f63d911061984d8e1757d4aec887"
+      }
+    },
+    {
+      "run_id": "S06-16104-10",
+      "seed": 16104,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.1,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.1006,
+        "machine_failure": 0.0414,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16104-10.csv",
+        "sha256": "4e703c04978cfef5abcb9673605f93f5f2926ee845b370949fb36594bf806687"
+      },
+      "truth": {
+        "path": "truth/S06-16104-10.csv",
+        "sha256": "54ec0957d7472401ed527b8e7960d0789c67d0878d256520d161f02bc84ffd14"
+      }
+    },
+    {
+      "run_id": "S06-16105-10",
+      "seed": 16105,
+      "scenario": "S06",
+      "environment": "G1",
+      "requested": 0.1,
+      "description": "prevalence",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.1003,
+        "machine_failure": 0.0432,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S06-16105-10.csv",
+        "sha256": "8eee403d6cb7fc20a62eaf4b9353434430f620f7d005ba0f1e5f7f042de14aaf"
+      },
+      "truth": {
+        "path": "truth/S06-16105-10.csv",
+        "sha256": "5a43227101ba54a9b96655d7e7625112b3288b463c9cb8b12aae581bef30a13f"
+      }
+    },
+    {
+      "run_id": "S07-16101-0",
+      "seed": 16101,
+      "scenario": "S07",
+      "environment": "G2",
+      "requested": 0.0,
+      "description": "independent failures",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0338,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0338
+      },
+      "inputs": {
+        "path": "inputs/S07-16101-0.csv",
+        "sha256": "f54f5a414b468fd74bb6018c77932d3034fe7daaf32eae7e725416bf73616690"
+      },
+      "truth": {
+        "path": "truth/S07-16101-0.csv",
+        "sha256": "0c58b6a92faac079e20fe3a863bc955ad5f140bc2e1d2f630772fd56298f673c"
+      }
+    },
+    {
+      "run_id": "S07-16102-0",
+      "seed": 16102,
+      "scenario": "S07",
+      "environment": "G2",
+      "requested": 0.0,
+      "description": "independent failures",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0292,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0292
+      },
+      "inputs": {
+        "path": "inputs/S07-16102-0.csv",
+        "sha256": "64327d6bcb1103fd1e76a9e24153cc1244e1bff9418b573589346358e0d9931d"
+      },
+      "truth": {
+        "path": "truth/S07-16102-0.csv",
+        "sha256": "be6e053104405003f943f7ab8073ea1ea54b361732a79b2333ca95c036649b74"
+      }
+    },
+    {
+      "run_id": "S07-16103-0",
+      "seed": 16103,
+      "scenario": "S07",
+      "environment": "G2",
+      "requested": 0.0,
+      "description": "independent failures",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0273,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0273
+      },
+      "inputs": {
+        "path": "inputs/S07-16103-0.csv",
+        "sha256": "42855410eb537e1240a2e14d5b2dc162b19268fd6252a2e519628bbf13975c08"
+      },
+      "truth": {
+        "path": "truth/S07-16103-0.csv",
+        "sha256": "454aba2cbb218dd234cb1dfee333c3be362fa1e559e3affca861ffd22878383a"
+      }
+    },
+    {
+      "run_id": "S07-16104-0",
+      "seed": 16104,
+      "scenario": "S07",
+      "environment": "G2",
+      "requested": 0.0,
+      "description": "independent failures",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0336,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0336
+      },
+      "inputs": {
+        "path": "inputs/S07-16104-0.csv",
+        "sha256": "8e47a192f358f2f5f5c9d576ced78eb1a187ed6b58cfad0a5276c7e66bd4b6c4"
+      },
+      "truth": {
+        "path": "truth/S07-16104-0.csv",
+        "sha256": "298ef7a43bf4bdd42ab72fdf2fa3163685d17bc44f04d20ae7ee9258174018bb"
+      }
+    },
+    {
+      "run_id": "S07-16105-0",
+      "seed": 16105,
+      "scenario": "S07",
+      "environment": "G2",
+      "requested": 0.0,
+      "description": "independent failures",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0334,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0334
+      },
+      "inputs": {
+        "path": "inputs/S07-16105-0.csv",
+        "sha256": "64e2a88c12eaa868f09ce9f24977314aef4ac7c3183b8296bb02d4475c87979a"
+      },
+      "truth": {
+        "path": "truth/S07-16105-0.csv",
+        "sha256": "b5f4812c7de89ec4286a44937d51e881a1417a790acd128da13f45792b3170ac"
+      }
+    },
+    {
+      "run_id": "S08-16101-0",
+      "seed": 16101,
+      "scenario": "S08",
+      "environment": "G1",
+      "requested": 0.0,
+      "description": "normal only",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S08-16101-0.csv",
+        "sha256": "6c23cf633ff2c1d18b02786c0ad30984bdb71a0644dc6a4623bde80ff6754437"
+      },
+      "truth": {
+        "path": "truth/S08-16101-0.csv",
+        "sha256": "bdf8cec0724e72b6e773278f598cd53abfb10ab0a06cd8665b94d89638a0912c"
+      }
+    },
+    {
+      "run_id": "S08-16102-0",
+      "seed": 16102,
+      "scenario": "S08",
+      "environment": "G1",
+      "requested": 0.0,
+      "description": "normal only",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S08-16102-0.csv",
+        "sha256": "0c302c998dfb91a921c587b03d8ee24bd92dd209687db58317c1d8a795403c9b"
+      },
+      "truth": {
+        "path": "truth/S08-16102-0.csv",
+        "sha256": "2aa04df874bbab53b1a66c8432fe8ccf2e065de6d4e92f8409d8f786ac8492ff"
+      }
+    },
+    {
+      "run_id": "S08-16103-0",
+      "seed": 16103,
+      "scenario": "S08",
+      "environment": "G1",
+      "requested": 0.0,
+      "description": "normal only",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S08-16103-0.csv",
+        "sha256": "bb00b4f4774e457fcfbfb835b23b6016512c703dffd9ce3bbb0bc6360e055723"
+      },
+      "truth": {
+        "path": "truth/S08-16103-0.csv",
+        "sha256": "cf057aca79a0b932d511968d95387a7550a39cff815ab1655f94f7aabac0576c"
+      }
+    },
+    {
+      "run_id": "S08-16104-0",
+      "seed": 16104,
+      "scenario": "S08",
+      "environment": "G1",
+      "requested": 0.0,
+      "description": "normal only",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S08-16104-0.csv",
+        "sha256": "625b8e4712799eae40a5598ff50c3099d8a29a308dd2ceec8eec5b5a67557c31"
+      },
+      "truth": {
+        "path": "truth/S08-16104-0.csv",
+        "sha256": "9650e213f9f3c5b341855ab4db9e5fa24795ae3618f7214af3305124260d93ec"
+      }
+    },
+    {
+      "run_id": "S08-16105-0",
+      "seed": 16105,
+      "scenario": "S08",
+      "environment": "G1",
+      "requested": 0.0,
+      "description": "normal only",
+      "rows_per_seed": 10000,
+      "actual_rates": {
+        "process_anomaly": 0.0,
+        "machine_failure": 0.0,
+        "sensor_anomaly": 0.0,
+        "random_failure": 0.0
+      },
+      "inputs": {
+        "path": "inputs/S08-16105-0.csv",
+        "sha256": "844a48847149ecd78b189b2ef7096b6dce4d90c2938393615ebcb58caf253107"
+      },
+      "truth": {
+        "path": "truth/S08-16105-0.csv",
+        "sha256": "320735d245775602ca5f873af868d91f24e165c6b6c532ea22e4eb349f993e17"
+      }
+    }
+  ]
+}

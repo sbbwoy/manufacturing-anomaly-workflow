@@ -56,6 +56,19 @@ EXP-012는 같은 미학습 관측을 비교해 학습 크기에 따른 점수 �
 
 동일 5% 후보 예산에서 보정·튜닝 결합의 AP는 0.4970, Precision@K는 0.3692, Recall@K는 0.5451이었다. EXP-011 중첩 방식의 AP는 0.4608이었고, 재학습 후보 Jaccard는 0.9655에서 0.9362로 낮아졌다. 독립 현장 데이터 성능은 미검증이며 운영 모델과 경보 설정은 기존 구성을 유지한다. [비교 그래프](artifacts/experiments/exp012/calibration_comparison.png) · [실험 계획 및 검증 기록](PLANS.md)
 
+## 비교 모델 동결 및 독립 합성 데이터
+
+[EXP-013](artifacts/experiments/exp013/report.md)과 [EXP-014](artifacts/experiments/exp014/report.md)를 거쳐 개발 자료 기반 최적화를 종료했다. [EXP-015](artifacts/experiments/exp015/report.md)에서 후보 6개를 동결했다. F03은 Q3, F06은 F04와 같은 M1 최대값을 사용한다. P1은 배치 상대 순위, P2는 미학습 보정 1,600행에서 정한 [고정 임계값](artifacts/experiments/exp015/threshold_policy.json)을 쓴다. 실험용 번들은 freeze_publication.load_verified()로 검증 후 로드한다.
+
+[EXP-016](artifacts/experiments/exp016/report.md)은 8개 시나리오와 5개 평가 seed로 55만 행을 생성했다. S06은 네 가지 주입률을 별도 배치로 구성한다. 평가 CSV는 로컬 protected_exp017/inputs 및 protected_exp017/truth에 따로 두며 Git에서 제외한다. 입력에는 UID가 연결 키로 포함되며 모델에는 공정 수치 8개만 전달한다. 합성 성능 평가는 [EXP-017 사전 등록 계획](artifacts/experiments/exp015/evaluation_protocol.md)에 따라 이후 수행한다.
+
+재현하려면 기존 EXP-014까지의 허용 입력이 있고 EXP-015·016 출력이 없는 새 작업 트리에서 Python 3.14.7로 다음 명령을 실행한다. 기존 출력이 있으면 실행이 중단된다.
+
+```powershell
+python experiment_freeze.py
+python experiment_synthetic.py
+```
+
 ## One-Class SVM 최종 Test 평가
 
 저장 모델과 고정 임계값으로 AI4I Test 2,000건을 한 번 평가했다. Test AP는 0.206055, ROC-AUC는 0.823689였으며 후보는 112건(5.60%)이었다. [Validation/Test 비교와 한계](artifacts/ocsvm_final_holdout/report.md) · [UID별 오탐·미탐](artifacts/ocsvm_final_holdout/test_errors.csv) · [PR 곡선](artifacts/ocsvm_final_holdout/pr_curve.png) · [혼동행렬](artifacts/ocsvm_final_holdout/confusion_matrix.png)

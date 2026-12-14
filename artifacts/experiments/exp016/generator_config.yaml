@@ -1,0 +1,90 @@
+{
+  "version": "016.1",
+  "rows": 10000,
+  "development_seed": 16000,
+  "evaluation_seeds": [
+    16101,
+    16102,
+    16103,
+    16104,
+    16105
+  ],
+  "severity": [
+    1,
+    2,
+    3
+  ],
+  "mechanisms": [
+    "thermal",
+    "power",
+    "overload",
+    "wear",
+    "dependence",
+    "compound"
+  ],
+  "rare_normal_probability": 0.015,
+  "sensor_rate": 0.07,
+  "missing_rate": 0.025,
+  "scenarios": {
+    "S01": [
+      "G1",
+      "nominal",
+      [
+        0.03
+      ]
+    ],
+    "S02": [
+      "G1",
+      "shift",
+      [
+        0.03
+      ]
+    ],
+    "S03": [
+      "G2",
+      "dependency shift",
+      [
+        0.03
+      ]
+    ],
+    "S04": [
+      "G2",
+      "alternative mechanisms",
+      [
+        0.03
+      ]
+    ],
+    "S05": [
+      "G2",
+      "sensor noise and missing",
+      [
+        0.03
+      ]
+    ],
+    "S06": [
+      "G1",
+      "prevalence",
+      [
+        0.01,
+        0.03,
+        0.05,
+        0.1
+      ]
+    ],
+    "S07": [
+      "G2",
+      "independent failures",
+      [
+        0.0
+      ]
+    ],
+    "S08": [
+      "G1",
+      "normal only",
+      [
+        0.0
+      ]
+    ]
+  },
+  "source_sha256": "aa901184095b8d130b0daa47f24b9b31b14ddf7da314fdd4cae691204a1e1f07"
+}
