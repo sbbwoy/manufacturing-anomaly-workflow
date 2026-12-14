@@ -1,0 +1,79 @@
+[
+  {
+    "scenario": "S01",
+    "environment": "G1",
+    "requested": 0.03,
+    "description": "nominal",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S02",
+    "environment": "G1",
+    "requested": 0.03,
+    "description": "shift",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S03",
+    "environment": "G2",
+    "requested": 0.03,
+    "description": "dependency shift",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S04",
+    "environment": "G2",
+    "requested": 0.03,
+    "description": "alternative mechanisms",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S05",
+    "environment": "G2",
+    "requested": 0.03,
+    "description": "sensor noise and missing",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S06",
+    "environment": "G1",
+    "requested": 0.01,
+    "description": "prevalence",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S06",
+    "environment": "G1",
+    "requested": 0.03,
+    "description": "prevalence",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S06",
+    "environment": "G1",
+    "requested": 0.05,
+    "description": "prevalence",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S06",
+    "environment": "G1",
+    "requested": 0.1,
+    "description": "prevalence",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S07",
+    "environment": "G2",
+    "requested": 0.0,
+    "description": "independent failures",
+    "rows_per_seed": 10000
+  },
+  {
+    "scenario": "S08",
+    "environment": "G1",
+    "requested": 0.0,
+    "description": "normal only",
+    "rows_per_seed": 10000
+  }
+]

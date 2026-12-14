@@ -1,1 +1,7 @@
 artifacts/anomaly_analysis/summary.json text eol=crlf
+# Preserve exact bytes of frozen metadata, model files and new source hashes.
+artifacts/experiments/exp015/** -text
+artifacts/experiments/exp016/** -text
+experiment_freeze.py text eol=lf
+freeze_publication.py text eol=lf
+synthetic_process.py text eol=lf
