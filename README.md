@@ -80,3 +80,15 @@ python experiment_synthetic.py
 저장 모델과 고정 임계값으로 AI4I Test 2,000건을 한 번 평가했다. Test AP는 0.206055, ROC-AUC는 0.823689였으며 후보는 112건(5.60%)이었다. [Validation/Test 비교와 한계](artifacts/ocsvm_final_holdout/report.md) · [UID별 오탐·미탐](artifacts/ocsvm_final_holdout/test_errors.csv) · [PR 곡선](artifacts/ocsvm_final_holdout/pr_curve.png) · [혼동행렬](artifacts/ocsvm_final_holdout/confusion_matrix.png)
 
 AI4I Test는 과거 전체 데이터 EDA와 Logistic Regression 평가에 사용됐다. Machine failure 라벨은 이상탐지의 대리 지표다.
+
+## EXP-017A 일반화 진단
+
+[진단 보고서](artifacts/experiments/exp017a/report.md) · [동일 평가 배치 비교](artifacts/experiments/exp017a/paired_deltas.csv)
+
+신규 합성 45개 배치에서 학습·보정·평가 운전 스트림을 분리했다. 같은 평가 자료에서 합성 학습으로 바꾸면 F01 AP는 S03에서 0.0684 상승했지만 S04에서 0.0691 하락했다. EXP-017의 F04 AP는 공정 이상 기준 0.2147, 기계 고장 기준 0.1314였다. 개발 고장 라벨과 합성 공정 라벨의 AP 차이만으로 과적합 정도를 추정할 수 없다. 운영 모델은 유지하며 EXP-018 통합을 보류한다.
+
+동결 파일과 봉인 예측이 있는 새 작업 환경에서 아래 명령을 사용한다. 기존 출력과 로컬 진단 모델을 덮어쓰지 않는다. 교차 실험만 완료된 경우 --phase report로 이어서 실행한다.
+
+~~~powershell
+python experiment_generalization.py --vault protected_exp017 --predictions protected_exp017_predictions
+~~~

@@ -1,0 +1,1409 @@
+group,method,x,y,reference,value,delta
+AI4I,pearson,Air temperature [K],Air temperature [K],1,1,0
+AI4I,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.8770099305,0
+AI4I,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,0.03769502925,0
+AI4I,pearson,Air temperature [K],Torque [Nm],-0.03146197247,-0.03146197247,0
+AI4I,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.02220920541,0
+AI4I,pearson,Air temperature [K],Temperature difference [K],-0.695937881,-0.695937881,0
+AI4I,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,-0.02589496168,0
+AI4I,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.007127353432,0
+AI4I,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.8770099305,0
+AI4I,pearson,Process temperature [K],Process temperature [K],1,1,0
+AI4I,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,0.02502375783,0
+AI4I,pearson,Process temperature [K],Torque [Nm],-0.02114091748,-0.02114091748,0
+AI4I,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.02421522831,0
+AI4I,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,-0.2653163554,0
+AI4I,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,-0.01687840954,0
+AI4I,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.01200974982,0
+AI4I,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,0.03769502925,0
+AI4I,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,0.02502375783,0
+AI4I,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+AI4I,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.8892115462,0
+AI4I,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.01493168431,0
+AI4I,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.03824254675,0
+AI4I,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.8095261736,0
+AI4I,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.3152578316,0
+AI4I,pearson,Torque [Nm],Air temperature [K],-0.03146197247,-0.03146197247,0
+AI4I,pearson,Torque [Nm],Process temperature [K],-0.02114091748,-0.02114091748,0
+AI4I,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.8892115462,0
+AI4I,pearson,Torque [Nm],Torque [Nm],1,1,0
+AI4I,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.02356584546,0
+AI4I,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.03153789842,0
+AI4I,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9774260806,0
+AI4I,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3445499129,0
+AI4I,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.02220920541,0
+AI4I,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.02421522831,0
+AI4I,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.01493168431,0
+AI4I,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.02356584546,0
+AI4I,pearson,Tool wear [min],Tool wear [min],1,1,0
+AI4I,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,-0.008375624802,0
+AI4I,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.02418028519,0
+AI4I,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9055178333,0
+AI4I,pearson,Temperature difference [K],Air temperature [K],-0.695937881,-0.695937881,0
+AI4I,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,-0.2653163554,0
+AI4I,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.03824254675,0
+AI4I,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.03153789842,0
+AI4I,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,-0.008375624802,0
+AI4I,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+AI4I,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.02673724328,0
+AI4I,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.003647049479,0
+AI4I,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,-0.02589496168,0
+AI4I,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,-0.01687840954,0
+AI4I,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.8095261736,0
+AI4I,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9774260806,0
+AI4I,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.02418028519,0
+AI4I,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.02673724328,0
+AI4I,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+AI4I,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3355039748,0
+AI4I,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.007127353432,0
+AI4I,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.01200974982,0
+AI4I,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.3152578316,0
+AI4I,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3445499129,0
+AI4I,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9055178333,0
+AI4I,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.003647049479,0
+AI4I,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3355039748,0
+AI4I,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+AI4I,spearman,Air temperature [K],Air temperature [K],1,1,0
+AI4I,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.8651905902,0
+AI4I,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,0.03331015388,0
+AI4I,spearman,Air temperature [K],Torque [Nm],-0.02848122019,-0.02848122019,0
+AI4I,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.02204528115,0
+AI4I,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,-0.7015336994,0
+AI4I,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,-0.0244807299,0
+AI4I,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.007769738466,0
+AI4I,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.8651905902,0
+AI4I,spearman,Process temperature [K],Process temperature [K],1,1,0
+AI4I,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,0.02498497102,0
+AI4I,spearman,Process temperature [K],Torque [Nm],-0.02110111616,-0.02110111616,0
+AI4I,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.02518427515,0
+AI4I,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,-0.2645239143,0
+AI4I,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,-0.01743236411,0
+AI4I,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.0134168013,0
+AI4I,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,0.03331015388,0
+AI4I,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,0.02498497102,0
+AI4I,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+AI4I,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.9150651306,0
+AI4I,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.01631887249,0
+AI4I,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.03161192163,0
+AI4I,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.8130101072,0
+AI4I,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2909561053,0
+AI4I,spearman,Torque [Nm],Air temperature [K],-0.02848122019,-0.02848122019,0
+AI4I,spearman,Torque [Nm],Process temperature [K],-0.02110111616,-0.02110111616,0
+AI4I,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.9150651306,0
+AI4I,spearman,Torque [Nm],Torque [Nm],1,1,0
+AI4I,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.02167832544,0
+AI4I,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.02691165242,0
+AI4I,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9770126619,0
+AI4I,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.3103197855,0
+AI4I,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.02204528115,0
+AI4I,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.02518427515,0
+AI4I,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.01631887249,0
+AI4I,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.02167832544,0
+AI4I,spearman,Tool wear [min],Tool wear [min],1,1,0
+AI4I,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,-0.007001916844,0
+AI4I,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.02160829905,0
+AI4I,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.922943558,0
+AI4I,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,-0.7015336994,0
+AI4I,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,-0.2645239143,0
+AI4I,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.03161192163,0
+AI4I,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.02691165242,0
+AI4I,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,-0.007001916844,0
+AI4I,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+AI4I,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.02365956612,0
+AI4I,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.004420483697,0
+AI4I,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,-0.0244807299,0
+AI4I,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,-0.01743236411,0
+AI4I,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.8130101072,0
+AI4I,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9770126619,0
+AI4I,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.02160829905,0
+AI4I,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.02365956612,0
+AI4I,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+AI4I,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.3035408894,0
+AI4I,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.007769738466,0
+AI4I,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.0134168013,0
+AI4I,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2909561053,0
+AI4I,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.3103197855,0
+AI4I,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.922943558,0
+AI4I,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.004420483697,0
+AI4I,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.3035408894,0
+AI4I,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S01,pearson,Air temperature [K],Air temperature [K],1,1,0
+S01,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.9039747706,0.02696484011
+S01,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.02878594088,-0.06648097013
+S01,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.03618292957,0.06764490204
+S01,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.0093548189,-0.01285438651
+S01,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.04651598085,0.7424538618
+S01,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.03572616039,0.06162112207
+S01,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.01926038599,0.01213303256
+S01,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.9039747706,0.02696484011
+S01,pearson,Process temperature [K],Process temperature [K],1,1,0
+S01,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1579422611,-0.1829660189
+S01,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1815463392,0.2026872567
+S01,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.001071328148,-0.02314390016
+S01,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.4691722286,0.7344885839
+S01,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1761158808,0.1929942903
+S01,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.06141013567,0.04940038586
+S01,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.02878594088,-0.06648097013
+S01,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1579422611,-0.1829660189
+S01,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S01,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.8846249183,0.004586627914
+S01,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.0179021992,0.002970514893
+S01,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.309529081,-0.2712865343
+S01,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7559972961,0.05352887753
+S01,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.2862151905,0.0290426411
+S01,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.03618292957,0.06764490204
+S01,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1815463392,0.2026872567
+S01,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.8846249183,0.004586627914
+S01,pearson,Torque [Nm],Torque [Nm],1,1,0
+S01,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.01577308903,0.007792756424
+S01,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3493952266,0.3178573281
+S01,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9612184005,-0.01620768005
+S01,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3256832603,-0.01886665261
+S01,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.0093548189,-0.01285438651
+S01,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.001071328148,-0.02314390016
+S01,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.0179021992,0.002970514893
+S01,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.01577308903,0.007792756424
+S01,pearson,Tool wear [min],Tool wear [min],1,1,0
+S01,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,-0.01681799227,-0.008442367472
+S01,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.01323330083,0.01094698436
+S01,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9188110131,0.01329317985
+S01,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.04651598085,0.7424538618
+S01,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.4691722286,0.7344885839
+S01,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.309529081,-0.2712865343
+S01,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3493952266,0.3178573281
+S01,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,-0.01681799227,-0.008442367472
+S01,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S01,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.3376520763,0.3109148331
+S01,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1036860593,0.1000390099
+S01,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.03572616039,0.06162112207
+S01,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1761158808,0.1929942903
+S01,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7559972961,0.05352887753
+S01,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9612184005,-0.01620768005
+S01,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.01323330083,0.01094698436
+S01,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.3376520763,0.3109148331
+S01,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S01,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3151451579,-0.02035881693
+S01,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.01926038599,0.01213303256
+S01,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.06141013567,0.04940038586
+S01,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.2862151905,0.0290426411
+S01,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3256832603,-0.01886665261
+S01,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9188110131,0.01329317985
+S01,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1036860593,0.1000390099
+S01,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3151451579,-0.02035881693
+S01,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S01,spearman,Air temperature [K],Air temperature [K],1,1,0
+S01,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.8990463691,0.03385577891
+S01,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.03121683797,-0.06452699185
+S01,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.03674970229,0.06523092248
+S01,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.01116298892,-0.01088229223
+S01,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.04623555767,0.7477692571
+S01,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.03589388224,0.06037461214
+S01,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.020397165,0.01262742653
+S01,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.8990463691,0.03385577891
+S01,spearman,Process temperature [K],Process temperature [K],1,1,0
+S01,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.1524764081,-0.1774613791
+S01,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1730467847,0.1941479009
+S01,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.004271431567,-0.02091284359
+S01,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.4489020798,0.7134259941
+S01,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1673166822,0.1847490463
+S01,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.05681584136,0.04339904006
+S01,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.03121683797,-0.06452699185
+S01,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.1524764081,-0.1774613791
+S01,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S01,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.8857757062,0.0292894244
+S01,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.01740434845,0.001085475963
+S01,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.2974585655,-0.2658466439
+S01,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7251864215,0.08782368566
+S01,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2490548362,0.04190126909
+S01,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.03674970229,0.06523092248
+S01,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1730467847,0.1941479009
+S01,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.8857757062,0.0292894244
+S01,spearman,Torque [Nm],Torque [Nm],1,1,0
+S01,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.01466838545,0.007009939987
+S01,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3354188927,0.3085072403
+S01,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9586129672,-0.01839969473
+S01,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.2817437136,-0.02857607183
+S01,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.01116298892,-0.01088229223
+S01,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.004271431567,-0.02091284359
+S01,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.01740434845,0.001085475963
+S01,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.01466838545,0.007009939987
+S01,spearman,Tool wear [min],Tool wear [min],1,1,0
+S01,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,-0.01738046608,-0.01037854924
+S01,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.01130502921,0.01030326983
+S01,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.9380406057,0.01509704776
+S01,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.04623555767,0.7477692571
+S01,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.4489020798,0.7134259941
+S01,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.2974585655,-0.2658466439
+S01,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3354188927,0.3085072403
+S01,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,-0.01738046608,-0.01037854924
+S01,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S01,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3238210237,0.3001614576
+S01,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.0882737158,0.0838532321
+S01,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.03589388224,0.06037461214
+S01,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1673166822,0.1847490463
+S01,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7251864215,0.08782368566
+S01,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9586129672,-0.01839969473
+S01,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.01130502921,0.01030326983
+S01,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3238210237,0.3001614576
+S01,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S01,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2742199363,-0.0293209531
+S01,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.020397165,0.01262742653
+S01,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.05681584136,0.04339904006
+S01,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2490548362,0.04190126909
+S01,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.2817437136,-0.02857607183
+S01,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.9380406057,0.01509704776
+S01,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.0882737158,0.0838532321
+S01,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2742199363,-0.0293209531
+S01,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S02,pearson,Air temperature [K],Air temperature [K],1,1,0
+S02,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.8339712927,-0.04303863773
+S02,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.02331057783,-0.06100560708
+S02,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.0275979782,0.05905995067
+S02,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.001193728722,-0.02101547669
+S02,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.03755624785,0.7334941289
+S02,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.02764263017,0.05353759185
+S02,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.01142024604,0.004292892613
+S02,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.8339712927,-0.04303863773
+S02,pearson,Process temperature [K],Process temperature [K],1,1,0
+S02,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1673092707,-0.1923330286
+S02,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1849393575,0.206080275
+S02,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.001778144846,-0.02243708346
+S02,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.5827393721,0.8480557274
+S02,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1805748117,0.1974532213
+S02,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.07896319639,0.06695344657
+S02,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.02331057783,-0.06100560708
+S02,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1673092707,-0.1923330286
+S02,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S02,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.9033491525,-0.01413760634
+S02,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.001407566804,-0.01352411751
+S02,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.2686581719,-0.2304156251
+S02,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.847641443,-0.03811526938
+S02,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.3868239686,-0.07156613698
+S02,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.0275979782,0.05905995067
+S02,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1849393575,0.206080275
+S02,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.9033491525,-0.01413760634
+S02,pearson,Torque [Nm],Torque [Nm],1,1,0
+S02,pearson,Torque [Nm],Tool wear [min],-0.02356584546,0.001298998447,0.0248648439
+S02,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.2942711721,0.2627332736
+S02,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9746951047,-0.002730975855
+S02,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.4284124709,0.08386255796
+S02,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.001193728722,-0.02101547669
+S02,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.001778144846,-0.02243708346
+S02,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.001407566804,-0.01352411751
+S02,pearson,Tool wear [min],Torque [Nm],-0.02356584546,0.001298998447,0.0248648439
+S02,pearson,Tool wear [min],Tool wear [min],1,1,0
+S02,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,0.00146209573,0.009837720531
+S02,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.0006334195432,0.02354686564
+S02,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.8684512255,-0.03706660782
+S02,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.03755624785,0.7334941289
+S02,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.5827393721,0.8480557274
+S02,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.2686581719,-0.2304156251
+S02,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.2942711721,0.2627332736
+S02,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,0.00146209573,0.009837720531
+S02,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S02,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.2863014528,0.2595642095
+S02,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1261792931,0.1225322436
+S02,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.02764263017,0.05353759185
+S02,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1805748117,0.1974532213
+S02,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.847641443,-0.03811526938
+S02,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9746951047,-0.002730975855
+S02,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.0006334195432,0.02354686564
+S02,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.2863014528,0.2595642095
+S02,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S02,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.4158698894,0.08036591465
+S02,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.01142024604,0.004292892613
+S02,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.07896319639,0.06695344657
+S02,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.3868239686,-0.07156613698
+S02,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.4284124709,0.08386255796
+S02,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.8684512255,-0.03706660782
+S02,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1261792931,0.1225322436
+S02,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.4158698894,0.08036591465
+S02,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S02,spearman,Air temperature [K],Air temperature [K],1,1,0
+S02,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.8226328027,-0.04255778744
+S02,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.02560090877,-0.05891106265
+S02,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.02887998296,0.05736120315
+S02,spearman,Air temperature [K],Tool wear [min],0.02204528115,-0.002764846105,-0.02481012725
+S02,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.03816464607,0.7396983455
+S02,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.02944768065,0.05392841055
+S02,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.006993525919,-0.0007762125471
+S02,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.8226328027,-0.04255778744
+S02,spearman,Process temperature [K],Process temperature [K],1,1,0
+S02,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.165400958,-0.1903859291
+S02,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1775409386,0.1986420548
+S02,spearman,Process temperature [K],Tool wear [min],0.02518427515,-0.001050622493,-0.02623489765
+S02,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.564014518,0.8285384323
+S02,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1743616811,0.1917940452
+S02,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.06726989235,0.05385309105
+S02,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.02560090877,-0.05891106265
+S02,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.165400958,-0.1903859291
+S02,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S02,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.9306194447,-0.01555431414
+S02,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,-0.00398312657,-0.02030199906
+S02,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.2654098756,-0.233797954
+S02,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.8315195777,-0.01850947056
+S02,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.3576450429,-0.0666889376
+S02,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.02887998296,0.05736120315
+S02,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1775409386,0.1986420548
+S02,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.9306194447,-0.01555431414
+S02,spearman,Torque [Nm],Torque [Nm],1,1,0
+S02,spearman,Torque [Nm],Tool wear [min],-0.02167832544,0.003118165571,0.02479649101
+S02,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.2827927137,0.2558810613
+S02,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9755426731,-0.001469988852
+S02,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.378931606,0.06861182058
+S02,spearman,Tool wear [min],Air temperature [K],0.02204528115,-0.002764846105,-0.02481012725
+S02,spearman,Tool wear [min],Process temperature [K],0.02518427515,-0.001050622493,-0.02623489765
+S02,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,-0.00398312657,-0.02030199906
+S02,spearman,Tool wear [min],Torque [Nm],-0.02167832544,0.003118165571,0.02479649101
+S02,spearman,Tool wear [min],Tool wear [min],1,1,0
+S02,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,0.002232341664,0.009234258508
+S02,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,0.001582525653,0.0231908247
+S02,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.8982092771,-0.02473428091
+S02,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.03816464607,0.7396983455
+S02,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.564014518,0.8285384323
+S02,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.2654098756,-0.233797954
+S02,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.2827927137,0.2558810613
+S02,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,0.002232341664,0.009234258508
+S02,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S02,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.2759888348,0.2523292687
+S02,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.1121773701,0.1077568865
+S02,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.02944768065,0.05392841055
+S02,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1743616811,0.1917940452
+S02,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.8315195777,-0.01850947056
+S02,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9755426731,-0.001469988852
+S02,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,0.001582525653,0.0231908247
+S02,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.2759888348,0.2523292687
+S02,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S02,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.3694209607,0.06588007134
+S02,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.006993525919,-0.0007762125471
+S02,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.06726989235,0.05385309105
+S02,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.3576450429,-0.0666889376
+S02,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.378931606,0.06861182058
+S02,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.8982092771,-0.02473428091
+S02,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.1121773701,0.1077568865
+S02,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.3694209607,0.06588007134
+S02,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S03,pearson,Air temperature [K],Air temperature [K],1,1,0
+S03,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.9142984214,0.03728849094
+S03,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,0.0570876822,0.01939265295
+S03,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.02635957483,0.05782154731
+S03,pearson,Air temperature [K],Tool wear [min],0.02220920541,-0.00196090181,-0.02417010722
+S03,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.0408483768,0.7367862578
+S03,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.04636752103,0.07226248271
+S03,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.007874969438,0.0007476160063
+S03,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.9142984214,0.03728849094
+S03,pearson,Process temperature [K],Process temperature [K],1,1,0
+S03,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,0.09145237945,0.06642862162
+S03,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1714129677,0.1925538852
+S03,pearson,Process temperature [K],Tool wear [min],0.02421522831,-0.001805327092,-0.0260205554
+S03,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.4420507698,0.7073671252
+S03,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.208687409,0.2255658186
+S03,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.05765863162,0.0456488818
+S03,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,0.0570876822,0.01939265295
+S03,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,0.09145237945,0.06642862162
+S03,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S03,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.2773994196,0.6118121266
+S03,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.001802123802,-0.01312956051
+S03,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,0.09917254014,0.1374150869
+S03,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,0.05462283044,0.8641490041
+S03,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.08975815027,0.2254996813
+S03,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.02635957483,0.05782154731
+S03,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1714129677,0.1925538852
+S03,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.2773994196,0.6118121266
+S03,pearson,Torque [Nm],Torque [Nm],1,1,0
+S03,pearson,Torque [Nm],Tool wear [min],-0.02356584546,0.002222756439,0.0257886019
+S03,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3644706091,0.3329327107
+S03,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9411385611,-0.0362875195
+S03,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3410524776,-0.003497435346
+S03,pearson,Tool wear [min],Air temperature [K],0.02220920541,-0.00196090181,-0.02417010722
+S03,pearson,Tool wear [min],Process temperature [K],0.02421522831,-0.001805327092,-0.0260205554
+S03,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.001802123802,-0.01312956051
+S03,pearson,Tool wear [min],Torque [Nm],-0.02356584546,0.002222756439,0.0257886019
+S03,pearson,Tool wear [min],Tool wear [min],1,1,0
+S03,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,-0.0001108798505,0.008264744951
+S03,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,0.00407484211,0.0282551273
+S03,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9190262262,0.01350839291
+S03,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.0408483768,0.7367862578
+S03,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.4420507698,0.7073671252
+S03,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,0.09917254014,0.1374150869
+S03,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3644706091,0.3329327107
+S03,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,-0.0001108798505,0.008264744951
+S03,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S03,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.4121111968,0.3853739535
+S03,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.124794057,0.1211470076
+S03,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.04636752103,0.07226248271
+S03,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.208687409,0.2255658186
+S03,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,0.05462283044,0.8641490041
+S03,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9411385611,-0.0362875195
+S03,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,0.00407484211,0.0282551273
+S03,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.4121111968,0.3853739535
+S03,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S03,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3235277816,-0.01197619318
+S03,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.007874969438,0.0007476160063
+S03,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.05765863162,0.0456488818
+S03,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.08975815027,0.2254996813
+S03,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3410524776,-0.003497435346
+S03,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9190262262,0.01350839291
+S03,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.124794057,0.1211470076
+S03,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3235277816,-0.01197619318
+S03,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S03,spearman,Air temperature [K],Air temperature [K],1,1,0
+S03,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.9046875282,0.03949693801
+S03,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,0.05398601931,0.02067586543
+S03,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.02146393904,0.04994515924
+S03,spearman,Air temperature [K],Tool wear [min],0.02204528115,-0.002353794886,-0.02439907603
+S03,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.03711577085,0.7386494703
+S03,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.04123451266,0.06571524256
+S03,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.004436764268,-0.003332974198
+S03,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.9046875282,0.03949693801
+S03,spearman,Process temperature [K],Process temperature [K],1,1,0
+S03,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,0.08966748387,0.06468251285
+S03,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1629329932,0.1840341094
+S03,spearman,Process temperature [K],Tool wear [min],0.02518427515,-0.002055115114,-0.02723939027
+S03,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.4272739142,0.6917978285
+S03,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1997718763,0.2172042404
+S03,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.04770964274,0.03429284144
+S03,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,0.05398601931,0.02067586543
+S03,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,0.08966748387,0.06468251285
+S03,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S03,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.2537356937,0.6613294369
+S03,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.002231192857,-0.01408767963
+S03,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,0.09803790693,0.1296498286
+S03,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,0.0640458558,0.877055963
+S03,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.07583549011,0.2151206152
+S03,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.02146393904,0.04994515924
+S03,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1629329932,0.1840341094
+S03,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.2537356937,0.6613294369
+S03,spearman,Torque [Nm],Torque [Nm],1,1,0
+S03,spearman,Torque [Nm],Tool wear [min],-0.02167832544,0.0004904457293,0.02216877117
+S03,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3536422748,0.3267306224
+S03,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.938187869,-0.03882479298
+S03,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.2940814263,-0.01623835915
+S03,spearman,Tool wear [min],Air temperature [K],0.02204528115,-0.002353794886,-0.02439907603
+S03,spearman,Tool wear [min],Process temperature [K],0.02518427515,-0.002055115114,-0.02723939027
+S03,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.002231192857,-0.01408767963
+S03,spearman,Tool wear [min],Torque [Nm],-0.02167832544,0.0004904457293,0.02216877117
+S03,spearman,Tool wear [min],Tool wear [min],1,1,0
+S03,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,-0.001067428921,0.005934487923
+S03,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,0.00244900451,0.02405730356
+S03,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.9388411736,0.01589761564
+S03,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.03711577085,0.7386494703
+S03,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.4272739142,0.6917978285
+S03,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,0.09803790693,0.1296498286
+S03,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3536422748,0.3267306224
+S03,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,-0.001067428921,0.005934487923
+S03,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S03,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3999179782,0.376258412
+S03,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.1062484059,0.1018279222
+S03,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.04123451266,0.06571524256
+S03,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1997718763,0.2172042404
+S03,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,0.0640458558,0.877055963
+S03,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.938187869,-0.03882479298
+S03,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,0.00244900451,0.02405730356
+S03,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3999179782,0.376258412
+S03,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S03,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2794155151,-0.02412537424
+S03,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.004436764268,-0.003332974198
+S03,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.04770964274,0.03429284144
+S03,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.07583549011,0.2151206152
+S03,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.2940814263,-0.01623835915
+S03,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.9388411736,0.01589761564
+S03,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.1062484059,0.1018279222
+S03,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2794155151,-0.02412537424
+S03,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S04,pearson,Air temperature [K],Air temperature [K],1,1,0
+S04,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.9265100105,0.04950008007
+S04,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.01690554886,-0.05460057811
+S04,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.02033249064,0.05179446311
+S04,pearson,Air temperature [K],Tool wear [min],0.02220920541,-0.00463988217,-0.02684908758
+S04,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.03435449139,0.7302923724
+S04,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.01924065875,0.04513562043
+S04,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.002501271998,-0.004626081433
+S04,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.9265100105,0.04950008007
+S04,pearson,Process temperature [K],Process temperature [K],1,1,0
+S04,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1399855343,-0.1650092921
+S04,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.154242713,0.1753836304
+S04,pearson,Process temperature [K],Tool wear [min],0.02421522831,-0.005355931029,-0.02957115934
+S04,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.407877788,0.6731941434
+S04,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1449497499,0.1618281595
+S04,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.04761796217,0.03560821236
+S04,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.01690554886,-0.05460057811
+S04,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1399855343,-0.1650092921
+S04,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S04,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.9173094016,-0.02809785538
+S04,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.0009199627227,-0.01401172159
+S04,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.3307929946,-0.2925504478
+S04,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7865078219,0.02301835167
+S04,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.3109601609,0.004297670676
+S04,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.02033249064,0.05179446311
+S04,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.154242713,0.1753836304
+S04,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.9173094016,-0.02809785538
+S04,pearson,Torque [Nm],Torque [Nm],1,1,0
+S04,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.003850873523,0.01971497193
+S04,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.360345806,0.3288079076
+S04,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9390650286,-0.03836105191
+S04,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3364588824,-0.008091030594
+S04,pearson,Tool wear [min],Air temperature [K],0.02220920541,-0.00463988217,-0.02684908758
+S04,pearson,Tool wear [min],Process temperature [K],0.02421522831,-0.005355931029,-0.02957115934
+S04,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.0009199627227,-0.01401172159
+S04,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.003850873523,0.01971497193
+S04,pearson,Tool wear [min],Tool wear [min],1,1,0
+S04,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,-0.002966984357,0.005408640445
+S04,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.00471827981,0.01946200538
+S04,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9183924639,0.01287463059
+S04,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.03435449139,0.7302923724
+S04,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.407877788,0.6731941434
+S04,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.3307929946,-0.2925504478
+S04,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.360345806,0.3288079076
+S04,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,-0.002966984357,0.005408640445
+S04,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S04,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.3383121798,0.3115749365
+S04,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1204084489,0.1167613994
+S04,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.01924065875,0.04513562043
+S04,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1449497499,0.1618281595
+S04,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7865078219,0.02301835167
+S04,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9390650286,-0.03836105191
+S04,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.00471827981,0.01946200538
+S04,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.3383121798,0.3115749365
+S04,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S04,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3147478673,-0.02075610752
+S04,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.002501271998,-0.004626081433
+S04,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.04761796217,0.03560821236
+S04,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.3109601609,0.004297670676
+S04,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3364588824,-0.008091030594
+S04,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9183924639,0.01287463059
+S04,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1204084489,0.1167613994
+S04,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3147478673,-0.02075610752
+S04,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S04,spearman,Air temperature [K],Air temperature [K],1,1,0
+S04,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.9185832635,0.05339267337
+S04,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.01671286022,-0.0500230141
+S04,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.01821114557,0.04669236577
+S04,spearman,Air temperature [K],Tool wear [min],0.02204528115,-0.007253392962,-0.02929867411
+S04,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.03239455822,0.7339282577
+S04,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.01734772313,0.04182845302
+S04,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,-0.001670391979,-0.009440130445
+S04,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.9185832635,0.05339267337
+S04,spearman,Process temperature [K],Process temperature [K],1,1,0
+S04,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.1380583895,-0.1630433605
+S04,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1472698547,0.1683709709
+S04,spearman,Process temperature [K],Tool wear [min],0.02518427515,-0.007914576797,-0.03309885195
+S04,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.3935076136,0.6580315279
+S04,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1382626585,0.1556950226
+S04,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.03673602437,0.02331922307
+S04,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.01671286022,-0.0500230141
+S04,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.1380583895,-0.1630433605
+S04,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S04,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.9367453575,-0.02168022693
+S04,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.002463991295,-0.0138548812
+S04,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.3264466719,-0.2948347503
+S04,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7582424129,0.05476769429
+S04,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2751359403,0.01582016496
+S04,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.01821114557,0.04669236577
+S04,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1472698547,0.1683709709
+S04,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.9367453575,-0.02168022693
+S04,spearman,Torque [Nm],Torque [Nm],1,1,0
+S04,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.005190467567,0.01648785787
+S04,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3474735763,0.3205619239
+S04,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9344253471,-0.04258731481
+S04,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.2891735074,-0.02114627805
+S04,spearman,Tool wear [min],Air temperature [K],0.02204528115,-0.007253392962,-0.02929867411
+S04,spearman,Tool wear [min],Process temperature [K],0.02518427515,-0.007914576797,-0.03309885195
+S04,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.002463991295,-0.0138548812
+S04,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.005190467567,0.01648785787
+S04,spearman,Tool wear [min],Tool wear [min],1,1,0
+S04,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,-0.005028265191,0.001973651653
+S04,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.006798582453,0.0148097166
+S04,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.9386487662,0.01570520825
+S04,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.03239455822,0.7339282577
+S04,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.3935076136,0.6580315279
+S04,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.3264466719,-0.2948347503
+S04,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3474735763,0.3205619239
+S04,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,-0.005028265191,0.001973651653
+S04,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S04,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3254272918,0.3017677257
+S04,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.1002300835,0.09580959985
+S04,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.01734772313,0.04182845302
+S04,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1382626585,0.1556950226
+S04,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7582424129,0.05476769429
+S04,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9344253471,-0.04258731481
+S04,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.006798582453,0.0148097166
+S04,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3254272918,0.3017677257
+S04,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S04,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2705781108,-0.03296277859
+S04,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,-0.001670391979,-0.009440130445
+S04,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.03673602437,0.02331922307
+S04,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2751359403,0.01582016496
+S04,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.2891735074,-0.02114627805
+S04,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.9386487662,0.01570520825
+S04,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.1002300835,0.09580959985
+S04,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2705781108,-0.03296277859
+S04,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S05,pearson,Air temperature [K],Air temperature [K],1,1,0
+S05,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.8891338905,0.01212396005
+S05,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.03381644241,-0.07151147167
+S05,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.03845985058,0.06992182305
+S05,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.004191890392,-0.01801731502
+S05,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.04881762687,0.7447555079
+S05,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.03801063397,0.06390559565
+S05,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.01578134331,0.008653989877
+S05,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.8891338905,0.01212396005
+S05,pearson,Process temperature [K],Process temperature [K],1,1,0
+S05,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1618126232,-0.186836381
+S05,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1770713185,0.198212236
+S05,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.0007205845163,-0.02349464379
+S05,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.5005069197,0.7658232751
+S05,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1634250742,0.1803034837
+S05,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.05963187938,0.04762212957
+S05,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.03381644241,-0.07151147167
+S05,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1618126232,-0.186836381
+S05,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S05,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.9066235333,-0.0174119871
+S05,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.007834493951,-0.007097190361
+S05,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.2891828292,-0.2509402824
+S05,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7385599371,0.07096623656
+S05,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.2992799089,0.01597792267
+S05,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.03845985058,0.06992182305
+S05,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1770713185,0.198212236
+S05,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.9066235333,-0.0174119871
+S05,pearson,Torque [Nm],Torque [Nm],1,1,0
+S05,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.008700413263,0.01486543219
+S05,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3137007415,0.2821628431
+S05,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9240999038,-0.05332617672
+S05,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3308274231,-0.01372248989
+S05,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.004191890392,-0.01801731502
+S05,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.0007205845163,-0.02349464379
+S05,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.007834493951,-0.007097190361
+S05,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.008700413263,0.01486543219
+S05,pearson,Tool wear [min],Tool wear [min],1,1,0
+S05,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,-0.006357147539,0.002018477262
+S05,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.004666746052,0.01951353914
+S05,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9190380118,0.01352017852
+S05,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.04881762687,0.7447555079
+S05,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.5005069197,0.7658232751
+S05,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.2891828292,-0.2509402824
+S05,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3137007415,0.2821628431
+S05,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,-0.006357147539,0.002018477262
+S05,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S05,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.284767813,0.2580305697
+S05,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1002920203,0.09664497086
+S05,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.03801063397,0.06390559565
+S05,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1634250742,0.1803034837
+S05,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7385599371,0.07096623656
+S05,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9240999038,-0.05332617672
+S05,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.004666746052,0.01951353914
+S05,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.284767813,0.2580305697
+S05,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S05,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3101999084,-0.02530406643
+S05,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.01578134331,0.008653989877
+S05,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.05963187938,0.04762212957
+S05,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.2992799089,0.01597792267
+S05,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3308274231,-0.01372248989
+S05,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9190380118,0.01352017852
+S05,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1002920203,0.09664497086
+S05,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3101999084,-0.02530406643
+S05,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S05,spearman,Air temperature [K],Air temperature [K],1,1,0
+S05,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.88533517,0.02014457986
+S05,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.03403969779,-0.06734985167
+S05,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.03874765454,0.06722887473
+S05,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.006404352482,-0.01564092867
+S05,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.0473751467,0.7489088461
+S05,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.03793156155,0.06241229145
+S05,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.01681732811,0.009047589642
+S05,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.88533517,0.02014457986
+S05,spearman,Process temperature [K],Process temperature [K],1,1,0
+S05,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.1600928216,-0.1850777926
+S05,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1721492215,0.1932503377
+S05,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.001271373774,-0.02391290138
+S05,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.4687040902,0.7332280045
+S05,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1572037092,0.1746360733
+S05,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.0531781937,0.0397613924
+S05,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.03403969779,-0.06734985167
+S05,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.1600928216,-0.1850777926
+S05,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S05,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.9228122982,-0.007747167634
+S05,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.009649524315,-0.006669348176
+S05,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.3002334304,-0.2686215088
+S05,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7112553167,0.1017547904
+S05,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2649767651,0.02597934018
+S05,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.03874765454,0.06722887473
+S05,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1721492215,0.1932503377
+S05,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.9228122982,-0.007747167634
+S05,spearman,Torque [Nm],Torque [Nm],1,1,0
+S05,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.008450514015,0.01322781142
+S05,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3184585924,0.2915469399
+S05,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9202056787,-0.05680698322
+S05,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.2865469263,-0.02377285918
+S05,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.006404352482,-0.01564092867
+S05,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.001271373774,-0.02391290138
+S05,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.009649524315,-0.006669348176
+S05,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.008450514015,0.01322781142
+S05,spearman,Tool wear [min],Tool wear [min],1,1,0
+S05,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,-0.00824360196,-0.001241685115
+S05,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.005358138785,0.01625016026
+S05,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.9382030115,0.01525945349
+S05,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.0473751467,0.7489088461
+S05,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.4687040902,0.7332280045
+S05,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.3002334304,-0.2686215088
+S05,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3184585924,0.2915469399
+S05,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,-0.00824360196,-0.001241685115
+S05,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S05,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.2882043682,0.2645448021
+S05,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.08998018007,0.08555969637
+S05,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.03793156155,0.06241229145
+S05,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1572037092,0.1746360733
+S05,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7112553167,0.1017547904
+S05,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9202056787,-0.05680698322
+S05,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.005358138785,0.01625016026
+S05,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.2882043682,0.2645448021
+S05,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S05,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2690212516,-0.03451963771
+S05,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.01681732811,0.009047589642
+S05,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.0531781937,0.0397613924
+S05,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2649767651,0.02597934018
+S05,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.2865469263,-0.02377285918
+S05,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.9382030115,0.01525945349
+S05,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.08998018007,0.08555969637
+S05,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2690212516,-0.03451963771
+S05,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S05_clean,pearson,Air temperature [K],Air temperature [K],1,1,0
+S05_clean,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.912631618,0.03562168756
+S05_clean,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.03389685948,-0.07159188873
+S05_clean,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.03745013015,0.06891210262
+S05_clean,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.006670160018,-0.01553904539
+S05_clean,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.05137646471,0.7473143457
+S05_clean,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.03645805002,0.0623530117
+S05_clean,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.01781291794,0.01068556451
+S05_clean,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.912631618,0.03562168756
+S05_clean,pearson,Process temperature [K],Process temperature [K],1,1,0
+S05_clean,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1658611996,-0.1908849574
+S05_clean,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.18021031,0.2013512275
+S05_clean,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.002338088819,-0.02187713949
+S05_clean,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.4551309161,0.7204472714
+S05_clean,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1697847743,0.1866631839
+S05_clean,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.06263921195,0.05062946213
+S05_clean,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.03389685948,-0.07159188873
+S05_clean,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1658611996,-0.1908849574
+S05_clean,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S05_clean,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.9167175259,-0.0275059797
+S05_clean,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.006787773987,-0.008143910324
+S05_clean,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.3313727957,-0.293130249
+S05_clean,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7826782264,0.02684794725
+S05_clean,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.303145568,0.01211226356
+S05_clean,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.03745013015,0.06891210262
+S05_clean,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.18021031,0.2013512275
+S05_clean,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.9167175259,-0.0275059797
+S05_clean,pearson,Torque [Nm],Torque [Nm],1,1,0
+S05_clean,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.007010031646,0.01655581381
+S05_clean,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3586886121,0.3271507136
+S05_clean,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9374037403,-0.0400223403
+S05_clean,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3319048699,-0.01264504302
+S05_clean,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.006670160018,-0.01553904539
+S05_clean,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.002338088819,-0.02187713949
+S05_clean,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.006787773987,-0.008143910324
+S05_clean,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.007010031646,0.01655581381
+S05_clean,pearson,Tool wear [min],Tool wear [min],1,1,0
+S05_clean,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,-0.008817081928,-0.0004414571267
+S05_clean,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.00324267038,0.02093761481
+S05_clean,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9192605564,0.01374272316
+S05_clean,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.05137646471,0.7473143457
+S05_clean,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.4551309161,0.7204472714
+S05_clean,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.3313727957,-0.293130249
+S05_clean,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3586886121,0.3271507136
+S05_clean,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,-0.008817081928,-0.0004414571267
+S05_clean,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S05_clean,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.3353794355,0.3086421922
+S05_clean,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1142303627,0.1105833133
+S05_clean,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.03645805002,0.0623530117
+S05_clean,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1697847743,0.1866631839
+S05_clean,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7826782264,0.02684794725
+S05_clean,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9374037403,-0.0400223403
+S05_clean,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.00324267038,0.02093761481
+S05_clean,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.3353794355,0.3086421922
+S05_clean,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S05_clean,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3153843802,-0.0201195946
+S05_clean,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.01781291794,0.01068556451
+S05_clean,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.06263921195,0.05062946213
+S05_clean,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.303145568,0.01211226356
+S05_clean,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3319048699,-0.01264504302
+S05_clean,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9192605564,0.01374272316
+S05_clean,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1142303627,0.1105833133
+S05_clean,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3153843802,-0.0201195946
+S05_clean,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S05_clean,spearman,Air temperature [K],Air temperature [K],1,1,0
+S05_clean,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.9069447183,0.04175412816
+S05_clean,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.03397339759,-0.06728355147
+S05_clean,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.03786167677,0.06634289696
+S05_clean,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.008822948294,-0.01322233285
+S05_clean,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.04727940481,0.7488131043
+S05_clean,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.0366096333,0.0610903632
+S05_clean,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.01883038008,0.01106064161
+S05_clean,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.9069447183,0.04175412816
+S05_clean,spearman,Process temperature [K],Process temperature [K],1,1,0
+S05_clean,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.1633270242,-0.1883119952
+S05_clean,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.174554731,0.1956558472
+S05_clean,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.002468969846,-0.02271530531
+S05_clean,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.4334736088,0.697997523
+S05_clean,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1637737363,0.1812061004
+S05_clean,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.05540726173,0.04199046043
+S05_clean,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.03397339759,-0.06728355147
+S05_clean,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.1633270242,-0.1883119952
+S05_clean,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S05_clean,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.9348747244,-0.01980959384
+S05_clean,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.00864993878,-0.007668933711
+S05_clean,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.3255364085,-0.2939244869
+S05_clean,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7531833719,0.05982673525
+S05_clean,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2684998248,0.02245628046
+S05_clean,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.03786167677,0.06634289696
+S05_clean,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.174554731,0.1956558472
+S05_clean,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.9348747244,-0.01980959384
+S05_clean,spearman,Torque [Nm],Torque [Nm],1,1,0
+S05_clean,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.007252845487,0.01442547995
+S05_clean,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3449167681,0.3180051157
+S05_clean,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9334680227,-0.04354463925
+S05_clean,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.286960767,-0.02335901843
+S05_clean,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.008822948294,-0.01322233285
+S05_clean,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.002468969846,-0.02271530531
+S05_clean,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.00864993878,-0.007668933711
+S05_clean,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.007252845487,0.01442547995
+S05_clean,spearman,Tool wear [min],Tool wear [min],1,1,0
+S05_clean,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,-0.01094111798,-0.003939201135
+S05_clean,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.004941138123,0.01666716093
+S05_clean,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.9385202893,0.01557673135
+S05_clean,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.04727940481,0.7488131043
+S05_clean,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.4334736088,0.697997523
+S05_clean,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.3255364085,-0.2939244869
+S05_clean,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3449167681,0.3180051157
+S05_clean,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,-0.01094111798,-0.003939201135
+S05_clean,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S05_clean,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3215105451,0.297850979
+S05_clean,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.0961880437,0.09176756
+S05_clean,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.0366096333,0.0610903632
+S05_clean,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1637737363,0.1812061004
+S05_clean,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7531833719,0.05982673525
+S05_clean,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9334680227,-0.04354463925
+S05_clean,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.004941138123,0.01666716093
+S05_clean,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3215105451,0.297850979
+S05_clean,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S05_clean,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2722071348,-0.03133375456
+S05_clean,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.01883038008,0.01106064161
+S05_clean,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.05540726173,0.04199046043
+S05_clean,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2684998248,0.02245628046
+S05_clean,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.286960767,-0.02335901843
+S05_clean,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.9385202893,0.01557673135
+S05_clean,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.0961880437,0.09176756
+S05_clean,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2722071348,-0.03133375456
+S05_clean,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S06,pearson,Air temperature [K],Air temperature [K],1,1,0
+S06,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.9097693549,0.03275942448
+S06,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.03830979469,-0.07600482395
+S06,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.04241414511,0.07387611758
+S06,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.002577517561,-0.01963168785
+S06,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.05523649662,0.7511743776
+S06,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.04073868837,0.06663365005
+S06,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.01626355034,0.009136196913
+S06,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.9097693549,0.03275942448
+S06,pearson,Process temperature [K],Process temperature [K],1,1,0
+S06,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1671201612,-0.192143919
+S06,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1875977016,0.2087386191
+S06,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.002424980864,-0.02179024744
+S06,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.4647328227,0.730049178
+S06,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1808073498,0.1976857594
+S06,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.06578055764,0.05377080782
+S06,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.03830979469,-0.07600482395
+S06,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1671201612,-0.192143919
+S06,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S06,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.886354834,0.002856712169
+S06,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,-0.004316070478,-0.01924775479
+S06,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.3202579059,-0.2820153592
+S06,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7606556811,0.04887049251
+S06,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.3056449258,0.009612905776
+S06,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.04241414511,0.07387611758
+S06,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1875977016,0.2087386191
+S06,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.886354834,0.002856712169
+S06,pearson,Torque [Nm],Torque [Nm],1,1,0
+S06,pearson,Torque [Nm],Tool wear [min],-0.02356584546,0.003229118816,0.02679496427
+S06,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3607577976,0.3292198992
+S06,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.961823211,-0.01560286956
+S06,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3438375036,-0.0007124093588
+S06,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.002577517561,-0.01963168785
+S06,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.002424980864,-0.02179024744
+S06,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,-0.004316070478,-0.01924775479
+S06,pearson,Tool wear [min],Torque [Nm],-0.02356584546,0.003229118816,0.02679496427
+S06,pearson,Tool wear [min],Tool wear [min],1,1,0
+S06,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,0.0003348795954,0.008710504397
+S06,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,0.002609316173,0.02678960136
+S06,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9183506513,0.01283281798
+S06,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.05523649662,0.7511743776
+S06,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.4647328227,0.730049178
+S06,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.3202579059,-0.2820153592
+S06,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3607577976,0.3292198992
+S06,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,0.0003348795954,0.008710504397
+S06,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S06,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.3479987752,0.321261532
+S06,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1235312253,0.1198841759
+S06,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.04073868837,0.06663365005
+S06,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1808073498,0.1976857594
+S06,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7606556811,0.04887049251
+S06,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.961823211,-0.01560286956
+S06,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,0.002609316173,0.02678960136
+S06,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.3479987752,0.321261532
+S06,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S06,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3300698662,-0.005434108538
+S06,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.01626355034,0.009136196913
+S06,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.06578055764,0.05377080782
+S06,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.3056449258,0.009612905776
+S06,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3438375036,-0.0007124093588
+S06,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9183506513,0.01283281798
+S06,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1235312253,0.1198841759
+S06,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3300698662,-0.005434108538
+S06,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S06,spearman,Air temperature [K],Air temperature [K],1,1,0
+S06,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.9009630554,0.03577246527
+S06,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.03661828109,-0.06992843497
+S06,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.03999401213,0.06847523233
+S06,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.004401316247,-0.0176439649
+S06,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.05237918109,0.7539128805
+S06,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.03795159656,0.06243232646
+S06,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.01612618906,0.008356450596
+S06,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.9009630554,0.03577246527
+S06,spearman,Process temperature [K],Process temperature [K],1,1,0
+S06,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.161269012,-0.186253983
+S06,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1794992035,0.2006003197
+S06,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.004253656942,-0.02093061821
+S06,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.4488526023,0.7133765165
+S06,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.172436528,0.1898688921
+S06,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.0587480884,0.0453312871
+S06,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.03661828109,-0.06992843497
+S06,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.161269012,-0.186253983
+S06,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S06,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.888023902,0.02704122857
+S06,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,-0.003295305494,-0.01961417799
+S06,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.3103611722,-0.2787492505
+S06,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7294396187,0.08357048847
+S06,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2692615886,0.02169451667
+S06,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.03999401213,0.06847523233
+S06,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1794992035,0.2006003197
+S06,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.888023902,0.02704122857
+S06,spearman,Torque [Nm],Torque [Nm],1,1,0
+S06,spearman,Torque [Nm],Tool wear [min],-0.02167832544,0.002940838556,0.02461916399
+S06,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3471235585,0.320211906
+S06,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9589870343,-0.0180256276
+S06,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.2985465769,-0.01177320853
+S06,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.004401316247,-0.0176439649
+S06,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.004253656942,-0.02093061821
+S06,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,-0.003295305494,-0.01961417799
+S06,spearman,Tool wear [min],Torque [Nm],-0.02167832544,0.002940838556,0.02461916399
+S06,spearman,Tool wear [min],Tool wear [min],1,1,0
+S06,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,0.001051251744,0.008053168588
+S06,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,0.002407640318,0.02401593937
+S06,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.93822424,0.01528068206
+S06,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.05237918109,0.7539128805
+S06,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.4488526023,0.7133765165
+S06,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.3103611722,-0.2787492505
+S06,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3471235585,0.320211906
+S06,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,0.001051251744,0.008053168588
+S06,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S06,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3342840713,0.3106245052
+S06,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.1074119302,0.1029914465
+S06,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.03795159656,0.06243232646
+S06,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.172436528,0.1898688921
+S06,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7294396187,0.08357048847
+S06,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9589870343,-0.0180256276
+S06,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,0.002407640318,0.02401593937
+S06,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3342840713,0.3106245052
+S06,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S06,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2874313301,-0.01610955927
+S06,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.01612618906,0.008356450596
+S06,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.0587480884,0.0453312871
+S06,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2692615886,0.02169451667
+S06,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.2985465769,-0.01177320853
+S06,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.93822424,0.01528068206
+S06,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.1074119302,0.1029914465
+S06,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2874313301,-0.01610955927
+S06,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S07,pearson,Air temperature [K],Air temperature [K],1,1,0
+S07,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.9101241945,0.03311426404
+S07,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.02747855954,-0.06517358879
+S07,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.0267569377,0.05821891017
+S07,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.003658873105,-0.0185503323
+S07,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.03194261256,0.7278804936
+S07,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.0241827575,0.05007771918
+S07,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.01202452772,0.004897174289
+S07,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.9101241945,0.03311426404
+S07,pearson,Process temperature [K],Process temperature [K],1,1,0
+S07,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1640896345,-0.1891133924
+S07,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1741626895,0.1953036069
+S07,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.004456050566,-0.01975917774
+S07,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.4431958641,0.7085122195
+S07,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1629135329,0.1797919425
+S07,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.0637492322,0.05173948238
+S07,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.02747855954,-0.06517358879
+S07,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1640896345,-0.1891133924
+S07,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S07,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.9181471892,-0.02893564302
+S07,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.004485841981,-0.01044584233
+S07,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.336378177,-0.2981356303
+S07,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7877920335,0.02173414011
+S07,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.3106081461,0.004649685537
+S07,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.0267569377,0.05821891017
+S07,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1741626895,0.1953036069
+S07,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.9181471892,-0.02893564302
+S07,pearson,Torque [Nm],Torque [Nm],1,1,0
+S07,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.005335791972,0.01823005349
+S07,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3622383629,0.3307004645
+S07,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9398933803,-0.03753270023
+S07,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3377856609,-0.006764252031
+S07,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.003658873105,-0.0185503323
+S07,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.004456050566,-0.01975917774
+S07,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.004485841981,-0.01044584233
+S07,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.005335791972,0.01823005349
+S07,pearson,Tool wear [min],Tool wear [min],1,1,0
+S07,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,0.002833143463,0.01120876827
+S07,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.005163018897,0.01901726629
+S07,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9174757021,0.01195786879
+S07,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.03194261256,0.7278804936
+S07,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.4431958641,0.7085122195
+S07,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.336378177,-0.2981356303
+S07,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3622383629,0.3307004645
+S07,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,0.002833143463,0.01120876827
+S07,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S07,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.3406716469,0.3139344037
+S07,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1277650831,0.1241180336
+S07,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.0241827575,0.05007771918
+S07,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1629135329,0.1797919425
+S07,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7877920335,0.02173414011
+S07,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9398933803,-0.03753270023
+S07,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.005163018897,0.01901726629
+S07,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.3406716469,0.3139344037
+S07,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S07,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3177588006,-0.01774517417
+S07,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.01202452772,0.004897174289
+S07,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.0637492322,0.05173948238
+S07,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.3106081461,0.004649685537
+S07,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3377856609,-0.006764252031
+S07,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9174757021,0.01195786879
+S07,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1277650831,0.1241180336
+S07,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3177588006,-0.01774517417
+S07,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S07,spearman,Air temperature [K],Air temperature [K],1,1,0
+S07,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.9007135872,0.03552299707
+S07,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.02824494534,-0.06155509922
+S07,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.02715827751,0.05563949771
+S07,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.00877374142,-0.01327153973
+S07,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.03227295483,0.7338066543
+S07,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.02292944268,0.04741017258
+S07,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.0173135867,0.009543848232
+S07,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.9007135872,0.03552299707
+S07,spearman,Process temperature [K],Process temperature [K],1,1,0
+S07,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.1601137854,-0.1850987565
+S07,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1671905423,0.1882916584
+S07,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.008953691369,-0.01623058378
+S07,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.428710354,0.6932342682
+S07,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1548651577,0.1722975218
+S07,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.06119946517,0.04778266386
+S07,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.02824494534,-0.06155509922
+S07,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.1601137854,-0.1850987565
+S07,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S07,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.936307827,-0.02124269635
+S07,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.003546819948,-0.01277205254
+S07,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.3272419353,-0.2956300137
+S07,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7598911399,0.05311896726
+S07,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2778766798,0.01307942547
+S07,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.02715827751,0.05563949771
+S07,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1671905423,0.1882916584
+S07,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.936307827,-0.02124269635
+S07,spearman,Torque [Nm],Torque [Nm],1,1,0
+S07,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.004158406162,0.01751991928
+S07,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3458483077,0.3189366552
+S07,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9358372852,-0.04117537679
+S07,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.2943218013,-0.01599798411
+S07,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.00877374142,-0.01327153973
+S07,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.008953691369,-0.01623058378
+S07,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.003546819948,-0.01277205254
+S07,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.004158406162,0.01751991928
+S07,spearman,Tool wear [min],Tool wear [min],1,1,0
+S07,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,0.003283528698,0.01028544554
+S07,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.004173561676,0.01743473737
+S07,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.9373216615,0.01437810356
+S07,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.03227295483,0.7338066543
+S07,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.428710354,0.6932342682
+S07,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.3272419353,-0.2956300137
+S07,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3458483077,0.3189366552
+S07,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,0.003283528698,0.01028544554
+S07,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S07,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3242198284,0.3005602622
+S07,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.1113243258,0.1069038421
+S07,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.02292944268,0.04741017258
+S07,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1548651577,0.1722975218
+S07,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7598911399,0.05311896726
+S07,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9358372852,-0.04117537679
+S07,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.004173561676,0.01743473737
+S07,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3242198284,0.3005602622
+S07,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S07,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2775490834,-0.02599180597
+S07,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.0173135867,0.009543848232
+S07,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.06119946517,0.04778266386
+S07,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2778766798,0.01307942547
+S07,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.2943218013,-0.01599798411
+S07,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.9373216615,0.01437810356
+S07,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.1113243258,0.1069038421
+S07,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2775490834,-0.02599180597
+S07,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S07_clean,pearson,Air temperature [K],Air temperature [K],1,1,0
+S07_clean,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.9100583939,0.03304846345
+S07_clean,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.02740240175,-0.065097431
+S07_clean,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.02651547257,0.05797744504
+S07_clean,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.004214908335,-0.01799429707
+S07_clean,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.03278272296,0.728720604
+S07_clean,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.02429605388,0.05019101556
+S07_clean,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.0120957227,0.004968369264
+S07_clean,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.9100583939,0.03304846345
+S07_clean,pearson,Process temperature [K],Process temperature [K],1,1,0
+S07_clean,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1642187283,-0.1892424861
+S07_clean,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1740461061,0.1951870235
+S07_clean,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.005393774423,-0.01882145389
+S07_clean,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.4440914695,0.7094078249
+S07_clean,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1629843525,0.1798627621
+S07_clean,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.06421674638,0.05220699657
+S07_clean,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.02740240175,-0.065097431
+S07_clean,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1642187283,-0.1892424861
+S07_clean,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S07_clean,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.9179619594,-0.02875041323
+S07_clean,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.004150937416,-0.0107807469
+S07_clean,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.336755446,-0.2985128993
+S07_clean,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7874451182,0.02208105542
+S07_clean,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.3102653974,0.004992434229
+S07_clean,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.02651547257,0.05797744504
+S07_clean,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1740461061,0.1951870235
+S07_clean,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.9179619594,-0.02875041323
+S07_clean,pearson,Torque [Nm],Torque [Nm],1,1,0
+S07_clean,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.004989743904,0.01857610155
+S07_clean,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3623701105,0.3308322121
+S07_clean,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9399232458,-0.03750283472
+S07_clean,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.3374521217,-0.007097791255
+S07_clean,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.004214908335,-0.01799429707
+S07_clean,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.005393774423,-0.01882145389
+S07_clean,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.004150937416,-0.0107807469
+S07_clean,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.004989743904,0.01857610155
+S07_clean,pearson,Tool wear [min],Tool wear [min],1,1,0
+S07_clean,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,0.003894989743,0.01227061454
+S07_clean,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.004470605323,0.01970967986
+S07_clean,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9177085206,0.01219068735
+S07_clean,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.03278272296,0.728720604
+S07_clean,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.4440914695,0.7094078249
+S07_clean,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.336755446,-0.2985128993
+S07_clean,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3623701105,0.3308322121
+S07_clean,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,0.003894989743,0.01227061454
+S07_clean,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S07_clean,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.3404939077,0.3137566644
+S07_clean,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1287026615,0.1250556121
+S07_clean,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.02429605388,0.05019101556
+S07_clean,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1629843525,0.1798627621
+S07_clean,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7874451182,0.02208105542
+S07_clean,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9399232458,-0.03750283472
+S07_clean,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.004470605323,0.01970967986
+S07_clean,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.3404939077,0.3137566644
+S07_clean,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S07_clean,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3178314129,-0.01767256194
+S07_clean,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.0120957227,0.004968369264
+S07_clean,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.06421674638,0.05220699657
+S07_clean,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.3102653974,0.004992434229
+S07_clean,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.3374521217,-0.007097791255
+S07_clean,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9177085206,0.01219068735
+S07_clean,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1287026615,0.1250556121
+S07_clean,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3178314129,-0.01767256194
+S07_clean,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S07_clean,spearman,Air temperature [K],Air temperature [K],1,1,0
+S07_clean,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.9007562492,0.03556565901
+S07_clean,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.02747980577,-0.06078995965
+S07_clean,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.02676258898,0.05524380917
+S07_clean,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.009444203933,-0.01260107721
+S07_clean,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.03333111203,0.7348648115
+S07_clean,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.02301388009,0.04749460998
+S07_clean,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.01766066325,0.009890924788
+S07_clean,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.9007562492,0.03556565901
+S07_clean,spearman,Process temperature [K],Process temperature [K],1,1,0
+S07_clean,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.1596217866,-0.1846067576
+S07_clean,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1667943249,0.1878954411
+S07_clean,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.009901543029,-0.01528273212
+S07_clean,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.429581558,0.6941054723
+S07_clean,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1546562452,0.1720886093
+S07_clean,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.06171628726,0.04829948596
+S07_clean,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.02747980577,-0.06078995965
+S07_clean,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.1596217866,-0.1846067576
+S07_clean,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S07_clean,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.9361513868,-0.02108625615
+S07_clean,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.003259397411,-0.01305947508
+S07_clean,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.3279967121,-0.2963847905
+S07_clean,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7598325681,0.0531775391
+S07_clean,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2776444394,0.01331166588
+S07_clean,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.02676258898,0.05524380917
+S07_clean,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1667943249,0.1878954411
+S07_clean,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.9361513868,-0.02108625615
+S07_clean,spearman,Torque [Nm],Torque [Nm],1,1,0
+S07_clean,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.003712549791,0.01796577565
+S07_clean,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3461112035,0.3191995511
+S07_clean,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9359477165,-0.04106494548
+S07_clean,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.294260715,-0.0160590704
+S07_clean,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.009444203933,-0.01260107721
+S07_clean,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.009901543029,-0.01528273212
+S07_clean,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.003259397411,-0.01305947508
+S07_clean,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.003712549791,0.01796577565
+S07_clean,spearman,Tool wear [min],Tool wear [min],1,1,0
+S07_clean,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,0.004055647841,0.01105756469
+S07_clean,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.003503923008,0.01810437604
+S07_clean,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.937536791,0.01459323302
+S07_clean,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.03333111203,0.7348648115
+S07_clean,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.429581558,0.6941054723
+S07_clean,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.3279967121,-0.2963847905
+S07_clean,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3461112035,0.3191995511
+S07_clean,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,0.004055647841,0.01105756469
+S07_clean,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S07_clean,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3239138355,0.3002542694
+S07_clean,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.1119685654,0.1075480817
+S07_clean,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.02301388009,0.04749460998
+S07_clean,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1546562452,0.1720886093
+S07_clean,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7598325681,0.0531775391
+S07_clean,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9359477165,-0.04106494548
+S07_clean,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.003503923008,0.01810437604
+S07_clean,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3239138355,0.3002542694
+S07_clean,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S07_clean,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2777351819,-0.0258057075
+S07_clean,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.01766066325,0.009890924788
+S07_clean,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.06171628726,0.04829948596
+S07_clean,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2776444394,0.01331166588
+S07_clean,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.294260715,-0.0160590704
+S07_clean,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.937536791,0.01459323302
+S07_clean,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.1119685654,0.1075480817
+S07_clean,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2777351819,-0.0258057075
+S07_clean,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S08,pearson,Air temperature [K],Air temperature [K],1,1,0
+S08,pearson,Air temperature [K],Process temperature [K],0.8770099305,0.910083058,0.03307312752
+S08,pearson,Air temperature [K],Rotational speed [rpm],0.03769502925,-0.04013020776,-0.07782523701
+S08,pearson,Air temperature [K],Torque [Nm],-0.03146197247,0.04477183829,0.07623381076
+S08,pearson,Air temperature [K],Tool wear [min],0.02220920541,0.01265356642,-0.009555638991
+S08,pearson,Air temperature [K],Temperature difference [K],-0.695937881,0.05397702152,0.7499149025
+S08,pearson,Air temperature [K],Mechanical power [W],-0.02589496168,0.04360529348,0.06950025516
+S08,pearson,Air temperature [K],Torque x tool wear [Nm min],0.007127353432,0.02562218988,0.01849483645
+S08,pearson,Process temperature [K],Air temperature [K],0.8770099305,0.910083058,0.03307312752
+S08,pearson,Process temperature [K],Process temperature [K],1,1,0
+S08,pearson,Process temperature [K],Rotational speed [rpm],0.02502375783,-0.1692801704,-0.1943039282
+S08,pearson,Process temperature [K],Torque [Nm],-0.02114091748,0.1886541116,0.2097950291
+S08,pearson,Process temperature [K],Tool wear [min],0.02421522831,0.00729276743,-0.01692246088
+S08,pearson,Process temperature [K],Temperature difference [K],-0.2653163554,0.4629453148,0.7282616702
+S08,pearson,Process temperature [K],Mechanical power [W],-0.01687840954,0.1817956717,0.1986740812
+S08,pearson,Process temperature [K],Torque x tool wear [Nm min],0.01200974982,0.06975469321,0.05774494339
+S08,pearson,Rotational speed [rpm],Air temperature [K],0.03769502925,-0.04013020776,-0.07782523701
+S08,pearson,Rotational speed [rpm],Process temperature [K],0.02502375783,-0.1692801704,-0.1943039282
+S08,pearson,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S08,pearson,Rotational speed [rpm],Torque [Nm],-0.8892115462,-0.8854155487,0.00379599749
+S08,pearson,Rotational speed [rpm],Tool wear [min],0.01493168431,0.0008147538037,-0.01411693051
+S08,pearson,Rotational speed [rpm],Temperature difference [K],-0.03824254675,-0.3220418933,-0.2837993466
+S08,pearson,Rotational speed [rpm],Mechanical power [W],-0.8095261736,-0.7602107724,0.04931540127
+S08,pearson,Rotational speed [rpm],Torque x tool wear [Nm min],-0.3152578316,-0.3008355155,0.01442231611
+S08,pearson,Torque [Nm],Air temperature [K],-0.03146197247,0.04477183829,0.07623381076
+S08,pearson,Torque [Nm],Process temperature [K],-0.02114091748,0.1886541116,0.2097950291
+S08,pearson,Torque [Nm],Rotational speed [rpm],-0.8892115462,-0.8854155487,0.00379599749
+S08,pearson,Torque [Nm],Torque [Nm],1,1,0
+S08,pearson,Torque [Nm],Tool wear [min],-0.02356584546,-0.002219394924,0.02134645053
+S08,pearson,Torque [Nm],Temperature difference [K],0.03153789842,0.3587949465,0.3272570481
+S08,pearson,Torque [Nm],Mechanical power [W],0.9774260806,0.9617193047,-0.01570677582
+S08,pearson,Torque [Nm],Torque x tool wear [Nm min],0.3445499129,0.338373296,-0.006176616971
+S08,pearson,Tool wear [min],Air temperature [K],0.02220920541,0.01265356642,-0.009555638991
+S08,pearson,Tool wear [min],Process temperature [K],0.02421522831,0.00729276743,-0.01692246088
+S08,pearson,Tool wear [min],Rotational speed [rpm],0.01493168431,0.0008147538037,-0.01411693051
+S08,pearson,Tool wear [min],Torque [Nm],-0.02356584546,-0.002219394924,0.02134645053
+S08,pearson,Tool wear [min],Tool wear [min],1,1,0
+S08,pearson,Tool wear [min],Temperature difference [K],-0.008375624802,-0.009492212977,-0.001116588175
+S08,pearson,Tool wear [min],Mechanical power [W],-0.02418028519,-0.001598785349,0.02258149984
+S08,pearson,Tool wear [min],Torque x tool wear [Nm min],0.9055178333,0.9181626556,0.01264482236
+S08,pearson,Temperature difference [K],Air temperature [K],-0.695937881,0.05397702152,0.7499149025
+S08,pearson,Temperature difference [K],Process temperature [K],-0.2653163554,0.4629453148,0.7282616702
+S08,pearson,Temperature difference [K],Rotational speed [rpm],-0.03824254675,-0.3220418933,-0.2837993466
+S08,pearson,Temperature difference [K],Torque [Nm],0.03153789842,0.3587949465,0.3272570481
+S08,pearson,Temperature difference [K],Tool wear [min],-0.008375624802,-0.009492212977,-0.001116588175
+S08,pearson,Temperature difference [K],Temperature difference [K],1,1,0
+S08,pearson,Temperature difference [K],Mechanical power [W],0.02673724328,0.3447648593,0.318027616
+S08,pearson,Temperature difference [K],Torque x tool wear [Nm min],0.003647049479,0.1132695402,0.1096224907
+S08,pearson,Mechanical power [W],Air temperature [K],-0.02589496168,0.04360529348,0.06950025516
+S08,pearson,Mechanical power [W],Process temperature [K],-0.01687840954,0.1817956717,0.1986740812
+S08,pearson,Mechanical power [W],Rotational speed [rpm],-0.8095261736,-0.7602107724,0.04931540127
+S08,pearson,Mechanical power [W],Torque [Nm],0.9774260806,0.9617193047,-0.01570677582
+S08,pearson,Mechanical power [W],Tool wear [min],-0.02418028519,-0.001598785349,0.02258149984
+S08,pearson,Mechanical power [W],Temperature difference [K],0.02673724328,0.3447648593,0.318027616
+S08,pearson,Mechanical power [W],Mechanical power [W],1,1,0
+S08,pearson,Mechanical power [W],Torque x tool wear [Nm min],0.3355039748,0.3260680441,-0.009435930682
+S08,pearson,Torque x tool wear [Nm min],Air temperature [K],0.007127353432,0.02562218988,0.01849483645
+S08,pearson,Torque x tool wear [Nm min],Process temperature [K],0.01200974982,0.06975469321,0.05774494339
+S08,pearson,Torque x tool wear [Nm min],Rotational speed [rpm],-0.3152578316,-0.3008355155,0.01442231611
+S08,pearson,Torque x tool wear [Nm min],Torque [Nm],0.3445499129,0.338373296,-0.006176616971
+S08,pearson,Torque x tool wear [Nm min],Tool wear [min],0.9055178333,0.9181626556,0.01264482236
+S08,pearson,Torque x tool wear [Nm min],Temperature difference [K],0.003647049479,0.1132695402,0.1096224907
+S08,pearson,Torque x tool wear [Nm min],Mechanical power [W],0.3355039748,0.3260680441,-0.009435930682
+S08,pearson,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
+S08,spearman,Air temperature [K],Air temperature [K],1,1,0
+S08,spearman,Air temperature [K],Process temperature [K],0.8651905902,0.9030273401,0.03783674996
+S08,spearman,Air temperature [K],Rotational speed [rpm],0.03331015388,-0.03821417452,-0.0715243284
+S08,spearman,Air temperature [K],Torque [Nm],-0.02848122019,0.04378640777,0.07226762796
+S08,spearman,Air temperature [K],Tool wear [min],0.02204528115,0.01117311823,-0.01087216292
+S08,spearman,Air temperature [K],Temperature difference [K],-0.7015336994,0.05250224649,0.7540359459
+S08,spearman,Air temperature [K],Mechanical power [W],-0.0244807299,0.04313422373,0.06761495362
+S08,spearman,Air temperature [K],Torque x tool wear [Nm min],0.007769738466,0.02376867863,0.01599894017
+S08,spearman,Process temperature [K],Air temperature [K],0.8651905902,0.9030273401,0.03783674996
+S08,spearman,Process temperature [K],Process temperature [K],1,1,0
+S08,spearman,Process temperature [K],Rotational speed [rpm],0.02498497102,-0.1625538346,-0.1875388057
+S08,spearman,Process temperature [K],Torque [Nm],-0.02110111616,0.1813208226,0.2024219388
+S08,spearman,Process temperature [K],Tool wear [min],0.02518427515,0.006603705591,-0.01858056956
+S08,spearman,Process temperature [K],Temperature difference [K],-0.2645239143,0.4460311015,0.7105550158
+S08,spearman,Process temperature [K],Mechanical power [W],-0.01743236411,0.1748094623,0.1922418265
+S08,spearman,Process temperature [K],Torque x tool wear [Nm min],0.0134168013,0.06258751035,0.04917070905
+S08,spearman,Rotational speed [rpm],Air temperature [K],0.03331015388,-0.03821417452,-0.0715243284
+S08,spearman,Rotational speed [rpm],Process temperature [K],0.02498497102,-0.1625538346,-0.1875388057
+S08,spearman,Rotational speed [rpm],Rotational speed [rpm],1,1,0
+S08,spearman,Rotational speed [rpm],Torque [Nm],-0.9150651306,-0.8884492919,0.02661583874
+S08,spearman,Rotational speed [rpm],Tool wear [min],0.01631887249,0.002684985026,-0.01363388747
+S08,spearman,Rotational speed [rpm],Temperature difference [K],-0.03161192163,-0.3124341626,-0.2808222409
+S08,spearman,Rotational speed [rpm],Mechanical power [W],-0.8130101072,-0.7301726429,0.08283746428
+S08,spearman,Rotational speed [rpm],Torque x tool wear [Nm min],-0.2909561053,-0.2652832686,0.02567283673
+S08,spearman,Torque [Nm],Air temperature [K],-0.02848122019,0.04378640777,0.07226762796
+S08,spearman,Torque [Nm],Process temperature [K],-0.02110111616,0.1813208226,0.2024219388
+S08,spearman,Torque [Nm],Rotational speed [rpm],-0.9150651306,-0.8884492919,0.02661583874
+S08,spearman,Torque [Nm],Torque [Nm],1,1,0
+S08,spearman,Torque [Nm],Tool wear [min],-0.02167832544,-0.001310242939,0.0203680825
+S08,spearman,Torque [Nm],Temperature difference [K],0.02691165242,0.3459198994,0.319008247
+S08,spearman,Torque [Nm],Mechanical power [W],0.9770126619,0.9590339675,-0.0179786944
+S08,spearman,Torque [Nm],Torque x tool wear [Nm min],0.3103197855,0.2964115222,-0.0139082633
+S08,spearman,Tool wear [min],Air temperature [K],0.02204528115,0.01117311823,-0.01087216292
+S08,spearman,Tool wear [min],Process temperature [K],0.02518427515,0.006603705591,-0.01858056956
+S08,spearman,Tool wear [min],Rotational speed [rpm],0.01631887249,0.002684985026,-0.01363388747
+S08,spearman,Tool wear [min],Torque [Nm],-0.02167832544,-0.001310242939,0.0203680825
+S08,spearman,Tool wear [min],Tool wear [min],1,1,0
+S08,spearman,Tool wear [min],Temperature difference [K],-0.007001916844,-0.007758845723,-0.0007569288792
+S08,spearman,Tool wear [min],Mechanical power [W],-0.02160829905,-0.0009236536167,0.02068464543
+S08,spearman,Tool wear [min],Torque x tool wear [Nm min],0.922943558,0.9372160845,0.01427252648
+S08,spearman,Temperature difference [K],Air temperature [K],-0.7015336994,0.05250224649,0.7540359459
+S08,spearman,Temperature difference [K],Process temperature [K],-0.2645239143,0.4460311015,0.7105550158
+S08,spearman,Temperature difference [K],Rotational speed [rpm],-0.03161192163,-0.3124341626,-0.2808222409
+S08,spearman,Temperature difference [K],Torque [Nm],0.02691165242,0.3459198994,0.319008247
+S08,spearman,Temperature difference [K],Tool wear [min],-0.007001916844,-0.007758845723,-0.0007569288792
+S08,spearman,Temperature difference [K],Temperature difference [K],1,1,0
+S08,spearman,Temperature difference [K],Mechanical power [W],0.02365956612,0.3311620256,0.3075024595
+S08,spearman,Temperature difference [K],Torque x tool wear [Nm min],0.004420483697,0.1007089121,0.09628842839
+S08,spearman,Mechanical power [W],Air temperature [K],-0.0244807299,0.04313422373,0.06761495362
+S08,spearman,Mechanical power [W],Process temperature [K],-0.01743236411,0.1748094623,0.1922418265
+S08,spearman,Mechanical power [W],Rotational speed [rpm],-0.8130101072,-0.7301726429,0.08283746428
+S08,spearman,Mechanical power [W],Torque [Nm],0.9770126619,0.9590339675,-0.0179786944
+S08,spearman,Mechanical power [W],Tool wear [min],-0.02160829905,-0.0009236536167,0.02068464543
+S08,spearman,Mechanical power [W],Temperature difference [K],0.02365956612,0.3311620256,0.3075024595
+S08,spearman,Mechanical power [W],Mechanical power [W],1,1,0
+S08,spearman,Mechanical power [W],Torque x tool wear [Nm min],0.3035408894,0.2860488842,-0.01749200517
+S08,spearman,Torque x tool wear [Nm min],Air temperature [K],0.007769738466,0.02376867863,0.01599894017
+S08,spearman,Torque x tool wear [Nm min],Process temperature [K],0.0134168013,0.06258751035,0.04917070905
+S08,spearman,Torque x tool wear [Nm min],Rotational speed [rpm],-0.2909561053,-0.2652832686,0.02567283673
+S08,spearman,Torque x tool wear [Nm min],Torque [Nm],0.3103197855,0.2964115222,-0.0139082633
+S08,spearman,Torque x tool wear [Nm min],Tool wear [min],0.922943558,0.9372160845,0.01427252648
+S08,spearman,Torque x tool wear [Nm min],Temperature difference [K],0.004420483697,0.1007089121,0.09628842839
+S08,spearman,Torque x tool wear [Nm min],Mechanical power [W],0.3035408894,0.2860488842,-0.01749200517
+S08,spearman,Torque x tool wear [Nm min],Torque x tool wear [Nm min],1,1,0
