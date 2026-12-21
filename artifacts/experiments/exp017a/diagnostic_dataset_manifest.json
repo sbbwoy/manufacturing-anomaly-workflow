@@ -1,0 +1,1445 @@
+{
+  "plan": {
+    "scenarios": [
+      "S01",
+      "S03",
+      "S04"
+    ],
+    "seeds": {
+      "train": [
+        17101,
+        17102,
+        17103,
+        17104,
+        17105
+      ],
+      "calibration": [
+        17201,
+        17202,
+        17203,
+        17204,
+        17205
+      ],
+      "evaluation": [
+        17301,
+        17302,
+        17303,
+        17304,
+        17305
+      ]
+    },
+    "rows": 10000,
+    "rate": 0.03,
+    "fit_prefix": 6400,
+    "calibration_prefix": 1600
+  },
+  "records": [
+    {
+      "role": "train",
+      "scenario": "S01",
+      "seed": 17101,
+      "rows": 10000,
+      "uid_hash": "9ee78cccb8e7cdbaa99ab419a874a4376df1751589dc3e6f47f9cef0b451b3c8",
+      "data_hash": "ec4c7820852c3454a7de6c6e4fdaa1ca12fe3d7ec05b9196fb7d47514a00b2a0",
+      "truth_hash": "cd22c4ee10608871d90e80d9c83ad4495a9b1f49c1d22ed2ff2ba2d97b0c567a"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S01",
+      "seed": 17201,
+      "rows": 10000,
+      "uid_hash": "b96bef053b94ea0538eb559d1634ddc3e2fcddb5e251506e5200047321f978ee",
+      "data_hash": "de8b4f5231de34a7805d5674054aa8f389410545ade10d4e563a0f1f8a2afaba",
+      "truth_hash": "ca489af27df414035ac4267bfef2777eeb054ec4d65be35f5c2d75867e7e6a5d"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S01",
+      "seed": 17301,
+      "rows": 10000,
+      "uid_hash": "c54662510a343601239c74731d4de6f435d8c18e5e0b6e59d1383a2fee475ffa",
+      "data_hash": "2be8d327034e855a4e611a86ee8527909f6a277a5a979d34d3dbec2237734d5f",
+      "truth_hash": "55289c4f4a9addea68adeb69ce796c180af349af3f2ee3c99e9e335ad6b9d987"
+    },
+    {
+      "role": "train",
+      "scenario": "S03",
+      "seed": 17101,
+      "rows": 10000,
+      "uid_hash": "2cf10fe9c3d899a494549641dbb823d5689e701bf60e563ac958cf78d6aac7e3",
+      "data_hash": "0b35185f903b69cb269c217ea5a6c12c94e2257a8b309be5dd5ecb962c5c7c7a",
+      "truth_hash": "0359f664549119eb2de41c0bfc47b36e6f9e2581bc6ec168b3ce5ca1f398c776"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S03",
+      "seed": 17201,
+      "rows": 10000,
+      "uid_hash": "244b4ed967ace5141eabcb5bacad4cebe49db1a81af79c4fa723aa4c3600b37e",
+      "data_hash": "ef53ddde312b16ca9e74aecc2a16437891175cab9e805f23ec4f470dee652433",
+      "truth_hash": "15010d20928831242ec15e0610105bdf98f080dae64994719b9541d3eff2cceb"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S03",
+      "seed": 17301,
+      "rows": 10000,
+      "uid_hash": "599b19768e96b59a6a84083e9b80b586db6d54794cf8e051a0055ddce8ab460e",
+      "data_hash": "f42cb426b941af10c90ab9520d594030286356c630cfdaace225931da6fdab6f",
+      "truth_hash": "526562204df760eaf709eed54f1c6fce546c92002b26df6a4f506cf4ef64859c"
+    },
+    {
+      "role": "train",
+      "scenario": "S04",
+      "seed": 17101,
+      "rows": 10000,
+      "uid_hash": "afc200575c65b91bf422cc93a86b559beaf062dc4a948687f1916b9db6e85cdb",
+      "data_hash": "727985e9f3a0df653e8df3486f4fb46a56dc2cdf471cadddcfd41f2e82969e7d",
+      "truth_hash": "f5234aeaef82a05ea9b2993215441f17a1b0cbea1caf90b939f3df27a530b688"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S04",
+      "seed": 17201,
+      "rows": 10000,
+      "uid_hash": "fdfdd3d6350c63d7fb251c4760219bc599b8937aa545b97c55bfb11ee1f600ac",
+      "data_hash": "5d68784fb25c49ed7db30e5c2006db7b32929d531457f20b5de8e086642d1901",
+      "truth_hash": "14e0495101c9be3d829f92abfeddfe7f54c81298f18492b88afeda557db4940b"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S04",
+      "seed": 17301,
+      "rows": 10000,
+      "uid_hash": "f33e0dd79697f0e5aed9d149c4f37f6b94ab4c9794a6ffd4327898e15889ec86",
+      "data_hash": "70db023d5d0497f0c5ceb24b7d2b9a19f384450b491cfa10f6d1e460e72c8137",
+      "truth_hash": "98282364ed4577925cbf46144ef6c0809194d3c5ded0035d6326fe1923aa6e9c"
+    },
+    {
+      "role": "train",
+      "scenario": "S01",
+      "seed": 17102,
+      "rows": 10000,
+      "uid_hash": "38a0efa9f9ca08b5008b05590bf0fc35b5fad2221aab9e913ce7e1f819201f83",
+      "data_hash": "0d886c038ee93b5507a6c2089adb4189cd895982e0b1813d9663ffb1db659acb",
+      "truth_hash": "1ccd57339e1579f4fb5fcc979859a4eae555a7e38880c940d5fea93ec7de0e1d"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S01",
+      "seed": 17202,
+      "rows": 10000,
+      "uid_hash": "d44ef792e1ae88df9ba38aa4234170b0778b9cb0126135f69a516a36bfb374d5",
+      "data_hash": "b3aad852327185548085d0500d6e68c91876ab2cb0dbc67ee5e29078c8b74edd",
+      "truth_hash": "49603fcf1dbbbb8eb9dee499e5af051d9bd09992f0283e84a46db80149970924"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S01",
+      "seed": 17302,
+      "rows": 10000,
+      "uid_hash": "7a9e232d6bd41fc7d3d3ee91c24ab27d58e54b5ae0992dcc7dde3d84c9f5606a",
+      "data_hash": "ff2830557d8bab5dad90e66ad5351f20f0d0d9d403e3bccc4b26723624fad603",
+      "truth_hash": "32107d62bd1993d5aa9868aae5e74cd3c558d7890a15f905ca6e502cd31a42bd"
+    },
+    {
+      "role": "train",
+      "scenario": "S03",
+      "seed": 17102,
+      "rows": 10000,
+      "uid_hash": "9ebdb424fa89149be8dd5f87b8d75358c954d806c4f14b0afb734793f2bcc15d",
+      "data_hash": "e73de66dbe863b2fe016f6632fc4506e59d2143f8460ec452ace77ef7d5327c8",
+      "truth_hash": "8f32e56d3acecd2c93760bc9bb53a06d29d95ee0ee61b6123da1e0748304e808"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S03",
+      "seed": 17202,
+      "rows": 10000,
+      "uid_hash": "161471cc8b6a78ffb47c31354c0bc792ebd3c37a9e80a556577138d909797e67",
+      "data_hash": "95a29c0f74b24980c1be3342cf16a2faefefc746da90fbd22fa21f2c7911acf3",
+      "truth_hash": "4d862b14bf953afd7cbd3306f3b4ad8633c05b63aaf8c9d5edfc89dce9ce3ee2"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S03",
+      "seed": 17302,
+      "rows": 10000,
+      "uid_hash": "ea62434fb0de8f652e6922d78c7df4660f4108952a15d76f56c416555de19d2e",
+      "data_hash": "738a2f4abb309a52afd9fceace2882b5536d68d5a357f0f2f7dad87104dea436",
+      "truth_hash": "a04aab1a010494971185afa771fc18cdd42afb8742a1d36e791b917c22f61572"
+    },
+    {
+      "role": "train",
+      "scenario": "S04",
+      "seed": 17102,
+      "rows": 10000,
+      "uid_hash": "941b152bae71d277a2bc3baeb40f6bceb51dd3d6a51129151fb7f50dbbc0cc8b",
+      "data_hash": "c45db606386e90b7da82aabf8c25c30ce7f1eb692f2a5c0f1cd39208e39c460a",
+      "truth_hash": "39e2bbae6bfeb95680d8b43f4f581f8cf4e6d515e519a741f610d1d66376f814"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S04",
+      "seed": 17202,
+      "rows": 10000,
+      "uid_hash": "58cb51106f2d617161d19d3edcc453d0c0935dfe974dc938fe6a2645ee45edcd",
+      "data_hash": "709b50896598b46f1b3382259222daedbd6bc0e4e97bdc022fbb4873bed3f348",
+      "truth_hash": "cc72f40895e929f2f547d6d004db2437abc9de91fc10aeee06d420e9166af482"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S04",
+      "seed": 17302,
+      "rows": 10000,
+      "uid_hash": "0f6dcd147406dc22961093e62f5cec3151bc8c675f16340b24f96438d0a5e59e",
+      "data_hash": "d32c35a3027378b5d6272a7ec36777b3b3303907f031014ea35be6cf0bf74e67",
+      "truth_hash": "acd47f18599447edb9ffb4e8d9d4344a02cbea8af8ca7195c0223186df9484cd"
+    },
+    {
+      "role": "train",
+      "scenario": "S01",
+      "seed": 17103,
+      "rows": 10000,
+      "uid_hash": "270ea0c963dc17d5a8877129bf2c543b0dd30c60ab036da06e9d61d61ed46650",
+      "data_hash": "fcb1ddd50cc22e1cbfd7f59b82df4a926f5ae1662ecd88656042ad5d26227f13",
+      "truth_hash": "567a4b0ab44212af14c37c644b7449cddaeb2c75521540ad6aeeac9140425ed1"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S01",
+      "seed": 17203,
+      "rows": 10000,
+      "uid_hash": "4e359c1c67e15df8256503a25d02f3e45dae855016086e3252d3b24fc814ac27",
+      "data_hash": "b5ee97c9fc97b04f6a914573fe72361c1d5dd9f465dab5e5c8789a5ff9145376",
+      "truth_hash": "fc123d83892a37dc72eab8c8234f819e14552fb378521bdae23632ac8c8ace45"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S01",
+      "seed": 17303,
+      "rows": 10000,
+      "uid_hash": "bcc274c62fbd71e195610225dcd642f54ac55a7af77ca81e6fb36bd3822964d9",
+      "data_hash": "15215008cef6f672f3eec32290201dcf30ade0ea6f3dc6a429fe47599a410913",
+      "truth_hash": "7d551261b424ef3d463629084adb97695ba1f41789e2411aa9dad29058e7c3fa"
+    },
+    {
+      "role": "train",
+      "scenario": "S03",
+      "seed": 17103,
+      "rows": 10000,
+      "uid_hash": "a857f315d344cde90bf685deffcf69f2e2ab9b30f6b278936c5302edfac580e4",
+      "data_hash": "f23af1259010b3503086315067abcd8173e879b114284ec1f4f77511ab57cbc5",
+      "truth_hash": "45cfc5a8bb22c494a050a3ad55fef10a10229b2b938ba73c5bf8badd09fc131d"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S03",
+      "seed": 17203,
+      "rows": 10000,
+      "uid_hash": "7639dd4077b9608c481eef9e53ac32fa7bec456a266c26ad98c79d0e752f0ada",
+      "data_hash": "9d100f13935063f887c049a40bfcab0c23a6fdc1f0cdc808de4a373e4bb3d01a",
+      "truth_hash": "2a3c43456f00a7e84f90c11a450cd89637173d4609bdbbd8d0d671ff78d688d1"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S03",
+      "seed": 17303,
+      "rows": 10000,
+      "uid_hash": "db574ce88b1f9aa2456e1b4868f0d2cb8392eda789e5439b33b8d2fc4f163825",
+      "data_hash": "a364a87f5523766a0fa3f5c5848c031aefa05f9a9905fe2efb2b4f2d94770071",
+      "truth_hash": "26203d985aaa2b0f481ebe5caa480ee8c16ed48e9795170977e225da2c389979"
+    },
+    {
+      "role": "train",
+      "scenario": "S04",
+      "seed": 17103,
+      "rows": 10000,
+      "uid_hash": "3d7207d0f1fc9805a56ea426375c136785657648b4be556c30427f23f1ba71c6",
+      "data_hash": "2c58f48a2c64c7c11f3c8d111c905b8a4ca389d0dae0e4c4767b741d6b3e0e97",
+      "truth_hash": "1ba545a933f11a2f85787f6e8ede3e0351f527a7bf824f199aea74a558e4a5d2"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S04",
+      "seed": 17203,
+      "rows": 10000,
+      "uid_hash": "1991c52a3dd6592d74c14c602440abc57935033c9cef3d7fb799e7e83bab3db8",
+      "data_hash": "6b36ae03d41021751b01811d4ffc89d8795f8a0861c9bccc70f0c9f105bb768a",
+      "truth_hash": "131911b0acd9081e6845876eca91df01dd123c172a178e24d1e484991828d286"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S04",
+      "seed": 17303,
+      "rows": 10000,
+      "uid_hash": "9db83eac5827ba65ea22be4629edd03591ba131cf26fbcbdfb55cbb83defca98",
+      "data_hash": "312aea9839d87b8ae903da0c8a438a3f0160e36a83af12f4f9675c1e674c2c68",
+      "truth_hash": "2ed1a1455bba75d2b89fc35bb453da57f756eae78959d6f9f51daf79b6a392c9"
+    },
+    {
+      "role": "train",
+      "scenario": "S01",
+      "seed": 17104,
+      "rows": 10000,
+      "uid_hash": "1e52f82d34e8c7e35cc7b7ff262755d29772634b8fe277b261a9002668768271",
+      "data_hash": "29baeee9895c343c3492804f23bda5329bd11246f1668f91d5c7720bb9fe9e51",
+      "truth_hash": "588632321b77f347de49a2e62cf1e26571699c45eb25a833f3f26d1749a569d1"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S01",
+      "seed": 17204,
+      "rows": 10000,
+      "uid_hash": "2a039eef1f16a4c677be2a3c931d856ff637354309f54bb4dba258f54bb081c2",
+      "data_hash": "390930330c1383a7f96967ddd6efa1a7a578bcb645e576ccf963801653b5d5a0",
+      "truth_hash": "49c37da963df8f819434dfbba79c019e9ac16e976ec55600326cb1cbe38faf6f"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S01",
+      "seed": 17304,
+      "rows": 10000,
+      "uid_hash": "3ad845d322b189585b53d62418641f5b9e3c069aa323226ab0efac1745da73e9",
+      "data_hash": "1a593ce59dde7b613d29b543b2f5dee800b446704abb7a56d1b67f6a55362fc4",
+      "truth_hash": "fb6b54f19493249095ee8a6c1efe0d36684877db0b9d963795baea641a89034c"
+    },
+    {
+      "role": "train",
+      "scenario": "S03",
+      "seed": 17104,
+      "rows": 10000,
+      "uid_hash": "1eb9de9b227d935cfd67c76c3fe693756e94075ef1a9c07993d0260e38e2fa9f",
+      "data_hash": "09957d24cf9418e097ce3caeb9cb1c09fca4af6c33bd9709f742b893167e11c6",
+      "truth_hash": "2a669bc30e603908318879e8194f7b3c9c4ac3acb2ba99c66125db7f283b7a25"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S03",
+      "seed": 17204,
+      "rows": 10000,
+      "uid_hash": "14b88727a0add4b05df5c3210d0beda958372faf710369fb4b061fca4a1dabd2",
+      "data_hash": "1da0a246e55d32ce49c2620215f7fcf5c6da28fe95987522d953a97682377810",
+      "truth_hash": "a865fa7b8b0678b9c629c86061ed8c66111a25541574dcc442700fc587a9fb3f"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S03",
+      "seed": 17304,
+      "rows": 10000,
+      "uid_hash": "8d4815dd50546e41626c3ab48d7673292330e9e1bd1772a21be87446ca1308d1",
+      "data_hash": "215e6ed5651b55570864f6ba1716b36737758feffd3c142a1a511dc462de52cc",
+      "truth_hash": "447051be8272ae387b2d02a65a40a229a293aeabae7e778e4fdfd8cc72603a27"
+    },
+    {
+      "role": "train",
+      "scenario": "S04",
+      "seed": 17104,
+      "rows": 10000,
+      "uid_hash": "8825d6f26c60d4ccacd90df11f9c0190384dbbe51149f880bde97d040e75037c",
+      "data_hash": "372305dd323a1737f8baac6b06993fd99fe4391d1d4ded4dfb6dfcd96f735849",
+      "truth_hash": "26b93aecff6008e86848e625f5aef243546aa202880854ed41a5cf948fc3668e"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S04",
+      "seed": 17204,
+      "rows": 10000,
+      "uid_hash": "2bb0fb1ae90c3108ed19b2cd2af2758242207109e7cbf9a48d3685ee452f9922",
+      "data_hash": "2b6534da8e721aab6da33e7b630aa2c336e6916280c0e1919b2fd1f827b776ef",
+      "truth_hash": "26f03bad2db894a21a4823c1cedb01d4a7764c316d40a2ec88f1cac740dd50bd"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S04",
+      "seed": 17304,
+      "rows": 10000,
+      "uid_hash": "f604be114084f1d51753d878ba704fa81c53c44b15a7db8be4588af0f9280a46",
+      "data_hash": "c5dc72ad54d11c1494d88c0bfc6582e8e376a3093a1f6584178cd9dbf499d741",
+      "truth_hash": "e002fcd0fff512fab1fb905ad0b4df0c00e6f011ce55664e37697c6c4b3f6cdc"
+    },
+    {
+      "role": "train",
+      "scenario": "S01",
+      "seed": 17105,
+      "rows": 10000,
+      "uid_hash": "382774d8c2f20fa2c6531392af46445cb7a0a9925787c6f9bcd6725765174287",
+      "data_hash": "1a483802cdf2d923b7d1ad41c1a6f7612813ed7a955d7a8aeaf346490b658267",
+      "truth_hash": "df271b21498f18a815cde966c166af150432ee10b4f8d20370e4c31e49c6fbb8"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S01",
+      "seed": 17205,
+      "rows": 10000,
+      "uid_hash": "74ea00c57ca7fdcd46822906151c4a62aeacf706f1111d9e46abee5f7d5794eb",
+      "data_hash": "304ae38e5bba5b9ff1ac531cedb9e01a5edc3475c0fef57fd1e5dd16d675d12e",
+      "truth_hash": "8573dcc52cc1b174a2871068ab20aa3aaa4c5dd381470d0c86b01944ba19b8da"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S01",
+      "seed": 17305,
+      "rows": 10000,
+      "uid_hash": "fd34d43183ec112697f9e7e7a9460d72871ce3e0feb0b690eb8d863e000d2721",
+      "data_hash": "db08dc0b7f09260b10c0980c58f6f97ca1a8fc8a88a5ade762edc2ebd8a0b96f",
+      "truth_hash": "fff19785eab45a7bd54b95e4bf14df991a736f8eb1407a18d0623a70fa1b6a37"
+    },
+    {
+      "role": "train",
+      "scenario": "S03",
+      "seed": 17105,
+      "rows": 10000,
+      "uid_hash": "a4e735655d52eed3627482a40e7bed6197a26bb8b5892e677a8a287a82b991aa",
+      "data_hash": "9d72eaef8958c5aa7ccf58e74391e4a2b3824f364b35311214500008589cfc9c",
+      "truth_hash": "b1ec8ecd0d93ee37acaa9fb9c1397e22ac86a3ae4b4ed88a13f2204a33a382ec"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S03",
+      "seed": 17205,
+      "rows": 10000,
+      "uid_hash": "14e810a3bf1eb8288a3183071b74142e467a949375c655a707208c3b3c02cdda",
+      "data_hash": "f051e36773fc993f137692ade209f2e0112f12eb16eb85852cd2f562b2ba9264",
+      "truth_hash": "ba2ecd2fe0d6e1ee7eaa1f6b436a2163dcc5b8660c8a59bd6a46c615339c354c"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S03",
+      "seed": 17305,
+      "rows": 10000,
+      "uid_hash": "2b5733ae4931c95580d43ba917f30036be804e9343c69ba629700a739835f20f",
+      "data_hash": "7164badf4c61b547e6cb9e0d0cb00edc6b399c00add1cd8548a409ccb11cb43b",
+      "truth_hash": "dd9e272ccd953be9299c4625cf9cb7d8ffd296e7610d5a2d56922cdeacbeb23d"
+    },
+    {
+      "role": "train",
+      "scenario": "S04",
+      "seed": 17105,
+      "rows": 10000,
+      "uid_hash": "4b8fefe5c7b964238ef50dbb299ff65e04aea85c0ce7cc0b3be3f5dd06b0ae19",
+      "data_hash": "3bcc2753a60a2756150d9e77e3d59dac2de0c1bc8bf353ac7af9f0e7cbe7d279",
+      "truth_hash": "39c99e1a9af0c6cb587cee3540bc14651f5cabf7e42bb5af5ff9aa71b94469f4"
+    },
+    {
+      "role": "calibration",
+      "scenario": "S04",
+      "seed": 17205,
+      "rows": 10000,
+      "uid_hash": "b62df74bba14791fcc266252196f4e9532bc8d97b7b29adc7eb10e26db1940a4",
+      "data_hash": "a01d2278ec8123612a4ac700226956a77bc60b75dab330ecdfd6c1d15e29665e",
+      "truth_hash": "203be008bb32fa8a0fcbda1e6bc5d6e15759f76d11ebec67fbe2064265efdaa9"
+    },
+    {
+      "role": "evaluation",
+      "scenario": "S04",
+      "seed": 17305,
+      "rows": 10000,
+      "uid_hash": "05ab04f946c6dfc82a37819f7d5634d6573215550f8da417234146d9071c7a79",
+      "data_hash": "fee7c43228a020228d73ea445bd82080f861ce7542d69cf2b8e708d7299c495d",
+      "truth_hash": "8250da385c4338984c8abfce60245491a2b517434a72f4b96e3303ab9166a501"
+    }
+  ],
+  "models": [
+    {
+      "file": "S01-17101.joblib",
+      "sha256": "86838508750215e71b513b274bef6460735af8b222743ce4f9be92acf9378090",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "29327f699c420f9d4b8f022417ab571f11b4ad97b0d03f2a35752d44173cc52b"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "03b393be258af8cd8ce79d54fc40bd2b6881eb607854b0170ef1593a702b208f"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "a91a458bb0218cc0486cb969412d90345f048f5cd98d14d7898f22d7a16491fc"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "03b393be258af8cd8ce79d54fc40bd2b6881eb607854b0170ef1593a702b208f"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "03b393be258af8cd8ce79d54fc40bd2b6881eb607854b0170ef1593a702b208f"
+        }
+      },
+      "thresholds": {
+        "F01": -1.5414949008602008,
+        "F02": 3.5937255121038514,
+        "F03": 0.9508281249999999,
+        "F04": 3.815449616763835,
+        "F05": 2.950694413740922
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07337028198816216,
+          "maximum": 0.06845555243578876
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05451746160704926,
+          "maximum": 0.4267269930836268
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.022206740489867673,
+          "maximum": 0.0503795598785204
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08053157382044952,
+          "maximum": 0.3499488884005399
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.014485970207940678,
+          "maximum": 0.021021169825808737
+        }
+      }
+    },
+    {
+      "file": "S03-17101.joblib",
+      "sha256": "cca8163f60cd2349c3cfce6614f76791f0086e407a927f37acee304b8e4185b0",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "82086dcead46199bdbc9a8141f1297ea6486aaf52e32d7fcdb7a6b33eec09702"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "8406660ee907226b076f66faa8ef6386f0ce1e1dd339b6d7f4de654121ad7462"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "d2ce2ab997ba4f86eee07319e2d5c6e5b855584ac82c66f92e3172264faf6572"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "8406660ee907226b076f66faa8ef6386f0ce1e1dd339b6d7f4de654121ad7462"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "8406660ee907226b076f66faa8ef6386f0ce1e1dd339b6d7f4de654121ad7462"
+        }
+      },
+      "thresholds": {
+        "F01": -3.124113825699922,
+        "F02": 3.538462833428802,
+        "F03": 0.9456249999999999,
+        "F04": 3.6953053049217717,
+        "F05": 2.7502742137829292
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07008651083923827,
+          "maximum": 0.0804850795713092
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05825453111906243,
+          "maximum": 0.3740573814872327
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.02202880469827544,
+          "maximum": 0.029304005172466053
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08354870506221558,
+          "maximum": 0.43859916530871373
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.011352041203721765,
+          "maximum": 0.027275698088562887
+        }
+      }
+    },
+    {
+      "file": "S04-17101.joblib",
+      "sha256": "62ad37aa980d1943c5f838ed02373a9c13ed6f8faa463b282d716ae385741766",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "3970e1b669d14d84fedf0e9613e9a2384ed2f7402817e7cc2e3bff6e130af13f"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "658a1cc12e876501b31d53081030fb87a7fe94e85a8cfc858aac9142f14b88c8"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "bb99bcd1d52ecbfeb9cd803a916dd2c26fdfbd2695f781fa62f737ef84118931"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "658a1cc12e876501b31d53081030fb87a7fe94e85a8cfc858aac9142f14b88c8"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "658a1cc12e876501b31d53081030fb87a7fe94e85a8cfc858aac9142f14b88c8"
+        }
+      },
+      "thresholds": {
+        "F01": -2.182112076305188,
+        "F02": 3.7403289862957267,
+        "F03": 0.9577265625,
+        "F04": 3.920022420683412,
+        "F05": 3.0558638017174444
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.0818205201365098,
+          "maximum": 0.13639304366362606
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.057633648305127086,
+          "maximum": 0.2906201000899608
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.02213607466672539,
+          "maximum": 0.05543726102681265
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08275855150939745,
+          "maximum": 0.3010248355511714
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.014258946611126498,
+          "maximum": 0.04477647876273726
+        }
+      }
+    },
+    {
+      "file": "S01-17102.joblib",
+      "sha256": "18bb3fdf3b7367208c737fc4028608b3a7b90cba74d4952ecfac20976dfc338d",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "8e02b3d0fa32780d471047d17c0c40141b5b1d021cd1d6d47f6beaeb92cd5f57"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "20b1603e160504bb14d39d84cbfbbd375f3dc2553564b614d6b23656c3cf3051"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "83f31ce28d249f74cd09c94731d40449785b412698b971798b4f769cb03fc6a3"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "20b1603e160504bb14d39d84cbfbbd375f3dc2553564b614d6b23656c3cf3051"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "20b1603e160504bb14d39d84cbfbbd375f3dc2553564b614d6b23656c3cf3051"
+        }
+      },
+      "thresholds": {
+        "F01": -4.707004954913671,
+        "F02": 3.5277675443120544,
+        "F03": 0.9531015624999999,
+        "F04": 3.8738603789202495,
+        "F05": 2.9155998540981742
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07190986922275394,
+          "maximum": 0.09691431814323774
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05366313898443005,
+          "maximum": 0.42197115624610737
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.02242081820585475,
+          "maximum": 0.04143538856292858
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08379117633944204,
+          "maximum": 0.3922628485293215
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.01374165020891743,
+          "maximum": 0.029906325421668333
+        }
+      }
+    },
+    {
+      "file": "S03-17102.joblib",
+      "sha256": "21e4f745332f2ed423076af1e33e0d82c5403c41987ea17bdf56e6bfe719189f",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "03920f3771f962632174dfb23fed93e90765951d47e6e74c2e9b2aff42e82025"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "07c95a71343c30a2aa7b09d63c07204dae47afaf5ff0d4e83fefa5eea99a660d"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "2c8c5e67df5a6bfdca4ead6349874b87ad1ada5b4b8c13b749df2d850d2e9af4"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "07c95a71343c30a2aa7b09d63c07204dae47afaf5ff0d4e83fefa5eea99a660d"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "07c95a71343c30a2aa7b09d63c07204dae47afaf5ff0d4e83fefa5eea99a660d"
+        }
+      },
+      "thresholds": {
+        "F01": -6.080598392783244,
+        "F02": 3.714353499892466,
+        "F03": 0.9489765625,
+        "F04": 3.866369707191092,
+        "F05": 2.9833805057028053
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07356977661397733,
+          "maximum": 0.07140459900052715
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05750887776741915,
+          "maximum": 0.29971319438087607
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.02216125354943513,
+          "maximum": 0.022318348395586416
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08012589811769666,
+          "maximum": 0.3948114275631406
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.0120706008680425,
+          "maximum": 0.0209624173247736
+        }
+      }
+    },
+    {
+      "file": "S04-17102.joblib",
+      "sha256": "72c3c6e96397cae61e9f9f4bf494b8a0461a348c91bbfc93c2c390d946cfd821",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "cf86c4d343a591e38d5c5e025eec6c0ef11247c8a2fa5e994c2a2389c75c099b"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "8aa049c3346672454a2e596061cdabd84b4ddbf6faf23c9585ecf875398a33c3"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "a5c8d38fe9b5f8196e1f959038f5697042b73404ed9397ad0c0bdbb02f23b9bd"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "8aa049c3346672454a2e596061cdabd84b4ddbf6faf23c9585ecf875398a33c3"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "8aa049c3346672454a2e596061cdabd84b4ddbf6faf23c9585ecf875398a33c3"
+        }
+      },
+      "thresholds": {
+        "F01": -1.800611180287646,
+        "F02": 3.398233492120152,
+        "F03": 0.9414218750000001,
+        "F04": 3.5015193182371176,
+        "F05": 2.7645426793156993
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07410592480638215,
+          "maximum": 0.11537116466894844
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.057858837625226756,
+          "maximum": 0.4373793130304116
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.022518343117384754,
+          "maximum": 0.04145002128419412
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08070629991512504,
+          "maximum": 0.37967141050202674
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.014071618912408506,
+          "maximum": 0.030800553467514716
+        }
+      }
+    },
+    {
+      "file": "S01-17103.joblib",
+      "sha256": "078edad32108e9ab2c6ad47b4ccdd9f52da592fb53fc223be527dd0668e31f71",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "5b511900f68b91831b17799d7fa0018167ecfbe5ea41b4f0f145f4245a9876cd"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "3da524baa2630554ca25a364e38c3a4a6431a81d1920c912befde3f54375786d"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "535e0a5bec5e3cafadcf144e208df99c297194469c5e368f813560db1517fd21"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "3da524baa2630554ca25a364e38c3a4a6431a81d1920c912befde3f54375786d"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "3da524baa2630554ca25a364e38c3a4a6431a81d1920c912befde3f54375786d"
+        }
+      },
+      "thresholds": {
+        "F01": -1.0586325748588337,
+        "F02": 3.560202820065208,
+        "F03": 0.9487812499999999,
+        "F04": 3.714353499892466,
+        "F05": 2.9207172106808903
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07842692828427976,
+          "maximum": 0.06829857769584598
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05360873732291134,
+          "maximum": 0.38795639015284633
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.02215277166699626,
+          "maximum": 0.023454111372152926
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08230492252740397,
+          "maximum": 0.2835269832508062
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.014242031891330323,
+          "maximum": 0.02686883925955807
+        }
+      }
+    },
+    {
+      "file": "S03-17103.joblib",
+      "sha256": "e0bcc15bea0beb7495b8f4794196aa83630f22697a4ca6b07875ea9c233de5b1",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "dc876e12804ea34892ba293ebaf6af65a3f0b01b11a79c507ca9e195d8d98a96"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "8a6ac61db4765527d5c97361ed0fa472f395a574b09082e80db307282a272f07"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "cea194d43207a2c2db8365cf95cb8cdd1d484fcc80e528ef3152d02935c1bd0d"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "8a6ac61db4765527d5c97361ed0fa472f395a574b09082e80db307282a272f07"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "8a6ac61db4765527d5c97361ed0fa472f395a574b09082e80db307282a272f07"
+        }
+      },
+      "thresholds": {
+        "F01": -2.3466469110034325,
+        "F02": 3.808382449540743,
+        "F03": 0.9565468749999999,
+        "F04": 3.9279276001905252,
+        "F05": 2.9961069906728564
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.08208646772401904,
+          "maximum": 0.10481190884060082
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05819339959691149,
+          "maximum": 0.34997282749975195
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.022045510717052453,
+          "maximum": 0.018312557937586224
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08397568528404452,
+          "maximum": 0.3444531214219745
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.011289176254560716,
+          "maximum": 0.039543457802245725
+        }
+      }
+    },
+    {
+      "file": "S04-17103.joblib",
+      "sha256": "ea0b7bc9144f04503319610edb5ed075cd387afa33bde0c2382d29348557b132",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "3f5434dbd6d11c6bfd7961e9a0a1a0194daf623c746c00ea92caeb1a41ce9712"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "b256ce0ff8990fd3648f1a711cecfdc000e619c0b54d1001afb72854228592e6"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "69e1c8dcd00e7d43b175bbc5dee7e877be088b63f08ded4a68598e172867d4b0"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "b256ce0ff8990fd3648f1a711cecfdc000e619c0b54d1001afb72854228592e6"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "b256ce0ff8990fd3648f1a711cecfdc000e619c0b54d1001afb72854228592e6"
+        }
+      },
+      "thresholds": {
+        "F01": -3.7525407511375306,
+        "F02": 3.65222171878546,
+        "F03": 0.949453125,
+        "F04": 3.780602885433667,
+        "F05": 2.798618376080792
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07526870895552684,
+          "maximum": 0.10987567427557794
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.059612466699942454,
+          "maximum": 0.27992447731110864
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.02244318612845355,
+          "maximum": 0.029500765249432116
+        },
+        "D4": {
+          "dual": 640.0000000000769,
+          "gamma": 0.1,
+          "minimum": -0.08527265325451502,
+          "maximum": 0.3063041573236873
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.014892483136529433,
+          "maximum": 0.03718174161555994
+        }
+      }
+    },
+    {
+      "file": "S01-17104.joblib",
+      "sha256": "0d10cfd0a557a8a1238d7fb62ed50b37b9e0f28ab2c48c53a61c30f65d9fe404",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "24ac1cc4334a120b87aa47e9acaf8f9a81d9df3e8ee3d74fbcb4bc0d5079849f"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "9715860b255b0e28d7002999eec6d08f6017a206880406d17780128d56d61f11"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "f620c8cc9e7cf377042ede456802c3bf80aaacf66e34ea571ad6e2f4096b1002"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "9715860b255b0e28d7002999eec6d08f6017a206880406d17780128d56d61f11"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "9715860b255b0e28d7002999eec6d08f6017a206880406d17780128d56d61f11"
+        }
+      },
+      "thresholds": {
+        "F01": -3.803081392410391,
+        "F02": 3.486094847911486,
+        "F03": 0.940953125,
+        "F04": 3.622545950639344,
+        "F05": 2.8455022090358555
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07338533245489005,
+          "maximum": 0.10364773392227039
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.052514753603883614,
+          "maximum": 0.4022356101048722
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.022180849328640534,
+          "maximum": 0.03418509902051973
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08167450274415759,
+          "maximum": 0.36483015463049495
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.013818038662009572,
+          "maximum": 0.026616152870771733
+        }
+      }
+    },
+    {
+      "file": "S03-17104.joblib",
+      "sha256": "714f7b4aeee91921bfd77722ab07b88a73cec64abfa5880d789fcd51b59d9bef",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "72d10794f71041451662a6801c1bc27aa8050420f50cd89dd2bc076c3203c764"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "2358a0588c314e196f8c49f1a0ab6c3334ee3881715ed97790876e99bb226302"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "749fa91dc7b0d3b3175b3ee67c6235cf50e8001838dd3e9f9e60029e1d0d6e78"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "2358a0588c314e196f8c49f1a0ab6c3334ee3881715ed97790876e99bb226302"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "2358a0588c314e196f8c49f1a0ab6c3334ee3881715ed97790876e99bb226302"
+        }
+      },
+      "thresholds": {
+        "F01": -0.7395425642009172,
+        "F02": 3.773776920363267,
+        "F03": 0.9581796875,
+        "F04": 4.019277378778753,
+        "F05": 2.953052590626298
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.06890194857229913,
+          "maximum": 0.09454224872434484
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05919576655292556,
+          "maximum": 0.3125131460554257
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.0224635691282977,
+          "maximum": 0.03181798819749822
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08378575465657764,
+          "maximum": 0.31069765501902763
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.01122783026667143,
+          "maximum": 0.026384083768625863
+        }
+      }
+    },
+    {
+      "file": "S04-17104.joblib",
+      "sha256": "64d71cd94557c3271bb5737f339c8c570595b197193e5b41d4cfb887c0f239c5",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "396ea93a0bfed042076f085f1218167a6cf086adcea9dd7827acc3dd0f0734d7"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "523f6fa02bf89118fe1841d4b86495d3d5bd8607ec883f9a23a3b7109e51beb2"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "9e9663cc3058aaf1d01690fad5bba01f5463811cf427421dbf16c87eee9553a8"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "523f6fa02bf89118fe1841d4b86495d3d5bd8607ec883f9a23a3b7109e51beb2"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "523f6fa02bf89118fe1841d4b86495d3d5bd8607ec883f9a23a3b7109e51beb2"
+        }
+      },
+      "thresholds": {
+        "F01": -2.3343448170456327,
+        "F02": 3.543853682063679,
+        "F03": 0.9515312499999999,
+        "F04": 3.670459306335241,
+        "F05": 2.8071494380673627
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07191850290404829,
+          "maximum": 0.13579256922162236
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05814578223434748,
+          "maximum": 0.3129077246772508
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.022147592669325585,
+          "maximum": 0.02266103092447643
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08324171206497932,
+          "maximum": 0.29989837732650243
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.014050299749714688,
+          "maximum": 0.04620336576997331
+        }
+      }
+    },
+    {
+      "file": "S01-17105.joblib",
+      "sha256": "7e562078bd517a3ad56f210a3aecde2f97a21741aa5f84fc8033725d11cede2a",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "e545f6223c3bbda0c921de53edfb622a0e658b050202e97e3121b06218dfd747"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "a4061c77883d3e127efbf54102af29e75fb709482aafae800b7dbcb628fce8e3"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "14ff4efc32d9835d032501fe82332c9112b1a5a5a0e685503c85d521c9d871ac"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "a4061c77883d3e127efbf54102af29e75fb709482aafae800b7dbcb628fce8e3"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "a4061c77883d3e127efbf54102af29e75fb709482aafae800b7dbcb628fce8e3"
+        }
+      },
+      "thresholds": {
+        "F01": -1.6749178736143904,
+        "F02": 3.5547233543005823,
+        "F03": 0.95428125,
+        "F04": 3.794396207566003,
+        "F05": 2.8899443149366317
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.07141528190036307,
+          "maximum": 0.09559424688441667
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.053915024504321604,
+          "maximum": 0.35284879075091946
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.02240297621503737,
+          "maximum": 0.03700279002582282
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08156130361238963,
+          "maximum": 0.35200134547506157
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.01480947603762853,
+          "maximum": 0.03276254897368891
+        }
+      }
+    },
+    {
+      "file": "S03-17105.joblib",
+      "sha256": "b751e8e3f7f488a6c844563fd51f9e04a59cb725dd6b9759fab39571c4e3c5f5",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "39fba7b967686138c3974106c8adaecfa40a932b912138e744da771a05636523"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "c4806fa4f004eaebfbd92c0c6e0747edade32b00191e77628eeff51d87f7c899"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "286ef25788904697a070be13b687e3ab337ffedfe3ae5fe1473fa7b76aefeff5"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "c4806fa4f004eaebfbd92c0c6e0747edade32b00191e77628eeff51d87f7c899"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "c4806fa4f004eaebfbd92c0c6e0747edade32b00191e77628eeff51d87f7c899"
+        }
+      },
+      "thresholds": {
+        "F01": -1.9648159999133838,
+        "F02": 3.599423533218489,
+        "F03": 0.9511328124999999,
+        "F04": 3.780602885433667,
+        "F05": 2.948177735229293
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.06486463705878184,
+          "maximum": 0.07732251481250801
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05789820318600785,
+          "maximum": 0.402825017294536
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.022163808459626518,
+          "maximum": 0.049797941019423746
+        },
+        "D4": {
+          "dual": 640.0000000000771,
+          "gamma": 0.1,
+          "minimum": -0.08245258403116058,
+          "maximum": 0.37009970058838637
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.011675328144038237,
+          "maximum": 0.02176775823256419
+        }
+      }
+    },
+    {
+      "file": "S04-17105.joblib",
+      "sha256": "fa0cc23104b7c3aa8868afe37f1b155743c43a66073af9cfeaa6b61a03863485",
+      "splits": {
+        "development": {
+          "rows": 8000,
+          "uid_sha256": "cd58d139bb9282da1bfd07c6e9d1ea1c8e4abcbf36767c86bf76e5ce17d99a00"
+        },
+        "fit": {
+          "rows": 6400,
+          "uid_sha256": "ece460ecb0b20a16eeec194df6a34d1023626fc50ffe041564b7a7f758a2a9b1"
+        },
+        "policy_calibration": {
+          "rows": 1600,
+          "uid_sha256": "915c83cbf207869fd80d444d61e5090c81f7ba382a6b0b6475cf9eaa6d392442"
+        },
+        "domain_fit": {
+          "rows": 6400,
+          "uid_sha256": "ece460ecb0b20a16eeec194df6a34d1023626fc50ffe041564b7a7f758a2a9b1"
+        },
+        "domain_reference": {
+          "rows": 6400,
+          "uid_sha256": "ece460ecb0b20a16eeec194df6a34d1023626fc50ffe041564b7a7f758a2a9b1"
+        }
+      },
+      "thresholds": {
+        "F01": -5.156833266467373,
+        "F02": 3.7079637017936955,
+        "F03": 0.9528515624999999,
+        "F04": 3.8515546214059513,
+        "F05": 2.919188072728666
+      },
+      "scales": {
+        "D1": {
+          "dual": 63.999999999995836,
+          "gamma": 0.005,
+          "minimum": -0.0772125265436336,
+          "maximum": 0.1417865760767725
+        },
+        "D2": {
+          "dual": 640.000000000077,
+          "gamma": 0.05,
+          "minimum": -0.05794593949844794,
+          "maximum": 0.2672484746373562
+        },
+        "D3": {
+          "dual": 640.000000000077,
+          "gamma": 0.01,
+          "minimum": -0.022197111412544268,
+          "maximum": 0.02794512563381446
+        },
+        "D4": {
+          "dual": 640.000000000077,
+          "gamma": 0.1,
+          "minimum": -0.08128149257966462,
+          "maximum": 0.3305424694177641
+        },
+        "D5": {
+          "dual": 63.999999999995836,
+          "gamma": 0.001,
+          "minimum": -0.014397048913992998,
+          "maximum": 0.03448009152032547
+        }
+      }
+    }
+  ],
+  "settings": {
+    "D1": {
+      "nu": 0.01,
+      "gamma": 0.005
+    },
+    "D2": {
+      "nu": 0.1,
+      "gamma": 0.05
+    },
+    "D3": {
+      "nu": 0.1,
+      "gamma": 0.01
+    },
+    "D4": {
+      "nu": 0.1,
+      "gamma": 0.1
+    },
+    "D5": {
+      "nu": 0.01,
+      "gamma": 0.001
+    }
+  },
+  "local": "protected_exp017a",
+  "cross_sha256": "f4b542bc6ae441084b7c30d52d138ddd79d3e7165bb06a38d150cde4deecbbf3",
+  "replayed": 45
+}
